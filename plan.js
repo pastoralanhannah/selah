@@ -889,45 +889,528 @@ window.PLAN = {
     prayer: "Ask Jesus for a second touch wherever your sight is blurry. Then pray for someone you’ve been impatient with, that God would give them clear sight too." },
 
   /* ───────────── LENT ───────────── */
-  { id: "lnt-w01", track: "w", season: "lent", date: "2027-02-10", title: "Return to me with all your heart", refs: "JOL 2:12-17; ISA 58:1-12" },
-  { id: "lnt-w02", track: "w", season: "lent", date: "2027-02-11", title: "Blessed are the poor in spirit", refs: "MAT 5:1-16" },
-  { id: "lnt-w03", track: "w", season: "lent", date: "2027-02-12", title: "From the inside out", refs: "MAT 5:17-48" },
-  { id: "lnt-sab01", track: "sab", season: "lent", date: "2027-02-13", title: "I love the LORD, because he hears", refs: "PSA 116" },
-  { id: "lnt-sun01", track: "sun", season: "lent", date: "2027-02-14", title: "Blessed is the one whose sin is covered", refs: "PSA 32" },
-  { id: "lnt-w04", track: "w", season: "lent", date: "2027-02-15", title: "In secret", refs: "MAT 6:1-18" },
-  { id: "lnt-w05", track: "w", season: "lent", date: "2027-02-16", title: "Don’t be anxious", refs: "MAT 6:19-34" },
-  { id: "lnt-w06", track: "w", season: "lent", date: "2027-02-17", title: "Ask, seek, knock", refs: "MAT 7:1-14" },
-  { id: "lnt-w07", track: "w", season: "lent", date: "2027-02-18", title: "A house on the rock", refs: "MAT 7:15-29" },
-  { id: "lnt-w08", track: "w", season: "lent", date: "2027-02-19", title: "What you are doing is not good", refs: "EXO 18" },
-  { id: "lnt-sab02", track: "sab", season: "lent", date: "2027-02-20", title: "Taste and see", refs: "PSA 34" },
-  { id: "lnt-sun02", track: "sun", season: "lent", date: "2027-02-21", title: "As the deer pants", refs: "PSA 42" },
-  { id: "lnt-w09", track: "w", season: "lent", date: "2027-02-22", title: "Too heavy for me", refs: "NUM 11:4-30" },
-  { id: "lnt-w10", track: "w", season: "lent", date: "2027-02-23", title: "Show me your glory", refs: "EXO 33:7-23" },
-  { id: "lnt-w11", track: "w", season: "lent", date: "2027-02-24", title: "Fed by ravens", refs: "1KI 17" },
-  { id: "lnt-w12", track: "w", season: "lent", date: "2027-02-25", title: "Fire on Carmel", refs: "1KI 18:1-40" },
-  { id: "lnt-w13", track: "w", season: "lent", date: "2027-02-26", title: "Under the broom tree", refs: "1KI 18:41-19:8" },
-  { id: "lnt-sab03", track: "sab", season: "lent", date: "2027-02-27", title: "Delight yourself in the LORD", refs: "PSA 37:1-11" },
-  { id: "lnt-sun03", track: "sun", season: "lent", date: "2027-02-28", title: "To you I lift up my soul", refs: "PSA 25" },
-  { id: "lnt-w14", track: "w", season: "lent", date: "2027-03-01", title: "A still small voice", refs: "1KI 19:9-21" },
-  { id: "lnt-w15", track: "w", season: "lent", date: "2027-03-02", title: "Passing the mantle", refs: "2KI 2:1-15" },
-  { id: "lnt-w16", track: "w", season: "lent", date: "2027-03-03", title: "Running the other way", refs: "JON 1" },
-  { id: "lnt-w17", track: "w", season: "lent", date: "2027-03-04", title: "A prayer from the deep", refs: "JON 2" },
-  { id: "lnt-w18", track: "w", season: "lent", date: "2027-03-05", title: "A second time", refs: "JON 3" },
-  { id: "lnt-sab04", track: "sab", season: "lent", date: "2027-03-06", title: "I waited patiently", refs: "PSA 40" },
-  { id: "lnt-sun04", track: "sun", season: "lent", date: "2027-03-07", title: "Out of the depths", refs: "PSA 130" },
-  { id: "lnt-w19", track: "w", season: "lent", date: "2027-03-08", title: "Is it right for you to be angry?", refs: "JON 4" },
-  { id: "lnt-w20", track: "w", season: "lent", date: "2027-03-09", title: "Who do you say I am?", refs: "MRK 8:27-9:1" },
-  { id: "lnt-w21", track: "w", season: "lent", date: "2027-03-10", title: "I believe; help my unbelief", refs: "MRK 9:2-29" },
-  { id: "lnt-w22", track: "w", season: "lent", date: "2027-03-11", title: "Who is the greatest?", refs: "MRK 9:30-50" },
-  { id: "lnt-w23", track: "w", season: "lent", date: "2027-03-12", title: "Let the children come", refs: "MRK 10:1-31" },
-  { id: "lnt-sab05", track: "sab", season: "lent", date: "2027-03-13", title: "Great is the LORD", refs: "PSA 145" },
-  { id: "lnt-sun05", track: "sun", season: "lent", date: "2027-03-14", title: "Teach me your way", refs: "PSA 86" },
-  { id: "lnt-w24", track: "w", season: "lent", date: "2027-03-15", title: "Not to be served, but to serve", refs: "MRK 10:32-52" },
-  { id: "lnt-w25", track: "w", season: "lent", date: "2027-03-16", title: "A house of prayer", refs: "MRK 11:12-33" },
-  { id: "lnt-w26", track: "w", season: "lent", date: "2027-03-17", title: "Give to God what is God’s", refs: "MRK 12:1-17" },
-  { id: "lnt-w27", track: "w", season: "lent", date: "2027-03-18", title: "The widow’s two coins", refs: "MRK 12:18-44" },
-  { id: "lnt-w28", track: "w", season: "lent", date: "2027-03-19", title: "Stay awake", refs: "MRK 13" },
-  { id: "lnt-sab06", track: "sab", season: "lent", date: "2027-03-20", title: "The fountain of life", refs: "PSA 36" },
+  { id: "lnt-w01", track: "w", season: "lent", date: "2027-02-10",
+    title: "Return to me with all your heart", refs: "JOL 2:12-17; ISA 58:1-12",
+    context: [
+      "Today is Ash Wednesday, the first day of Lent: forty days (not counting Sundays) of preparing for Easter. Joel spoke after a devastating locust plague. He called the whole nation, from elders to nursing babies, to stop and turn back to God.",
+      "Isaiah 58 confronts people who fasted carefully and still treated others harshly. God says the fast he wants is setting people free, sharing bread with the hungry, and not hiding from your own family. Then comes the promise: “You will be like a watered garden.”"
+    ],
+    soul: [
+      "“Tear your heart and not your garments.” Lent isn’t about religious performance. Pastors know all the outward forms; you may even lead an Ash Wednesday service tonight. Joel’s invitation is quieter and more personal: “Yet even now… turn to me with all your heart.”",
+      "Notice the reason Joel gives for turning: “for he is gracious and merciful, slow to anger, and abundant in loving kindness.” You aren’t turning back to a God with arms folded. You’re turning toward the One who has been waiting for you."
+    ],
+    voice: "Tim Keller often pointed out that religion says, “I obey, therefore I’m accepted,” while the gospel says, “I’m accepted, therefore I obey.” Lent is a season to turn from the first to the second.",
+    questions: [
+      "What would it mean for you to return to God “with all your heart” this Lent, not just your habits?",
+      "Is there a practice, fast or change God might be inviting you into for these forty days?",
+      "Where might your spiritual life have become outward form more than inward turning?"
+    ],
+    prayer: "Read Joel 2:13 slowly. Tell God honestly where your heart has wandered, and ask him to make these forty days a real return." },
+  { id: "lnt-w02", track: "w", season: "lent", date: "2027-02-11",
+    title: "Blessed are the poor in spirit", refs: "MAT 5:1-16",
+    context: [
+      "For the next week we sit with the Sermon on the Mount, Jesus’ longest recorded teaching, in Matthew 5–7. He goes up on a hillside near the Sea of Galilee and sits down, the posture of a rabbi teaching. A new Moses is giving words from a mountain.",
+      "He begins with blessings, the Beatitudes. Each one turns the world’s values upside down: blessed are the poor in spirit, those who mourn, the meek, the hungry for righteousness, the merciful, the pure in heart, the peacemakers, the persecuted. Then: “You are the light of the world.”"
+    ],
+    soul: [
+      "Jesus doesn’t say, try harder to be poor in spirit. He announces that the Kingdom is already open to people who come up empty. That includes pastors who feel more depleted than devoted. Your emptiness isn’t a disqualification. It may be the doorway.",
+      "And after all that blessing comes calling: you are salt, you are light. Not you should become light. You are. Letting it shine starts with receiving the blessing first."
+    ],
+    voice: "Dallas Willard argued in The Divine Conspiracy that the Beatitudes aren’t a list of virtues to achieve. They announce that God’s blessing is available even to the people the world counts as hopeless.",
+    questions: [
+      "Which Beatitude describes where you are right now?",
+      "Where do you feel “poor in spirit,” and can you receive that as a place of blessing?",
+      "How is your light shining in ordinary places this week, beyond the church?"
+    ],
+    prayer: "Read the Beatitudes slowly and stop at the one that describes you. Thank Jesus that his blessing reaches you there." },
+  { id: "lnt-w03", track: "w", season: "lent", date: "2027-02-12",
+    title: "From the inside out", refs: "MAT 5:17-48",
+    context: [
+      "Jesus says he came not to abolish the Law but to fulfill it. Then comes a pattern repeated six times: “You have heard that it was said… but I tell you.” He moves each command inward, from murder to anger, from adultery to lust, from oaths to plain honesty.",
+      "The section ends with the hardest words of all: “love your enemies… and pray for those who mistreat you.” Then: “you shall be perfect, just as your Father in heaven is perfect.” The word means whole, complete, mature."
+    ],
+    soul: [
+      "Jesus isn’t raising the bar to crush us. He’s showing where real change happens: in the heart, where anger and lust and dishonesty start. Behavior management can make a good pastor look good. Only grace can make a pastor whole.",
+      "Think of the person who has been hardest to love lately. Jesus doesn’t ask you to feel warm toward them first. He asks you to pray for them. Praying for someone has a way of changing the one who prays."
+    ],
+    voice: "Dietrich Bonhoeffer warned in The Cost of Discipleship against “cheap grace”: grace that forgives without changing us. The Sermon on the Mount is costly grace, the kind that remakes us from within.",
+    questions: [
+      "Which of Jesus’ six “but I tell you” statements hits closest to home?",
+      "Who is hardest for you to love right now, and could you pray for them by name?",
+      "Where would you like God to make you more whole, not just better behaved?"
+    ],
+    prayer: "Pray for the person you find hardest to love. Ask God to bless them, and to change whatever in your own heart needs changing." },
+  { id: "lnt-sab01", track: "sab", season: "lent", date: "2027-02-13", title: "I love the LORD, because he listens", refs: "PSA 116",
+    note: "A thank-you psalm from someone God rescued from death. It holds one of the gentlest lines in the Bible: “Return to your rest, my soul, for the LORD has dealt bountifully with you.”",
+    prompt: "Read verses 1–9. Then speak verse 7 to yourself several times, slowly, and let your soul actually rest." },
+  { id: "lnt-sun01", track: "sun", season: "lent", date: "2027-02-14",
+    title: "Blessed is the one whose sin is covered", refs: "PSA 32",
+    soul: [
+      "David describes what hiding did to him: “When I kept silence, my bones wasted away.” Then what confession did: “I acknowledged my sin to you… and you forgave.” Unconfessed sin is heavy, and pastors can carry it a long time behind a public role.",
+      "Before you lead others to God this morning, set down anything you’ve been carrying. Then hear God’s promise in verse 8: “I will counsel you with my eye on you.”"
+    ],
+    questions: [ "Is there anything you need to stop keeping silent about before God this morning?" ],
+    prayer: "“LORD, I won’t hide from you. Forgive me, cover me, and keep your eye on me as I serve today.”" },
+  { id: "lnt-w04", track: "w", season: "lent", date: "2027-02-15",
+    title: "In secret", refs: "MAT 6:1-18",
+    context: [
+      "Jesus turns to three practices at the heart of Jewish devotion: giving, praying and fasting. Each time he warns against doing it “to be seen by men” and calls his followers to do it in secret, where “your Father who sees in secret will reward you.”",
+      "In the middle he gives the Lord’s Prayer. It begins with “Our Father” and is short on purpose: “your Father knows what things you need before you ask him.” The only line he explains afterward is the one about forgiving others."
+    ],
+    soul: [
+      "Almost everything a pastor does is visible. You pray in public, give in public and teach in public. That isn’t wrong, but it makes the secret place essential. A life with God that only happens in front of people slowly becomes a performance.",
+      "This quiet morning time is your inner room. No one sees it, and no one will applaud it. That’s exactly why it matters. Your Father sees, and he is the reward."
+    ],
+    voice: "Eugene Peterson wrote in Working the Angles that the most important parts of a pastor’s work are the ones no one sees: prayer, Scripture and attentiveness to God.",
+    questions: [
+      "How much of your life with God happens where no one sees it?",
+      "Is there anything you do spiritually mostly to be seen?",
+      "Which line of the Lord’s Prayer do you most need to pray slowly today?"
+    ],
+    prayer: "Pray the Lord’s Prayer very slowly, one line at a time, pausing after each. Let it be just between you and your Father." },
+  { id: "lnt-w05", track: "w", season: "lent", date: "2027-02-16",
+    title: "Don’t be anxious", refs: "MAT 6:19-34",
+    context: [
+      "Jesus talks about money and worry together. “Where your treasure is, there your heart will be also.” No one can serve two masters, God and money. Then he points to the birds, which don’t sow or reap, and the wildflowers, which don’t labor, yet God feeds and clothes them.",
+      "“Seek first God’s Kingdom and his righteousness; and all these things will be given to you as well.” Then a very practical word: “don’t be anxious for tomorrow… Each day’s own evil is sufficient.”"
+    ],
+    soul: [
+      "Pastors worry about budgets, attendance, staff, their own families, the future of the church. Jesus doesn’t call worry a sin to shame you. He calls you to look at the birds. Literally. Go outside and watch them. They are sermons about the Father’s care.",
+      "Notice the time frame: today. Not this year, not next month. God gives grace for one day at a time, and anxiety always lives in a tomorrow that hasn’t been given yet."
+    ],
+    voice: "In C.S. Lewis’s The Screwtape Letters, the senior devil wants humans always living in the future, because that’s where anxiety lives. God wants us in the present, where he meets us.",
+    questions: [
+      "What are you most anxious about this week?",
+      "Where is your treasure, and is your heart following it?",
+      "What would it look like to live just today well?"
+    ],
+    prayer: "Name your worries one by one and hand each to your Father. Then pray verse 33: “I’ll seek your Kingdom first today.”" },
+  { id: "lnt-w06", track: "w", season: "lent", date: "2027-02-17",
+    title: "Ask, seek, knock", refs: "MAT 7:1-14",
+    context: [
+      "Jesus warns against judging others, with a vivid picture: noticing the speck in your brother’s eye while ignoring the beam in your own. Then he invites persistent prayer: “Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened.”",
+      "He compares God to a human father: “If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!” Then the Golden Rule, and the narrow gate."
+    ],
+    soul: [
+      "Leaders are paid to spot problems, and it’s easy to see everyone else’s specks. Jesus doesn’t say never notice. He says start with your own eye. Humility makes you safe to correct others.",
+      "Then he moves straight to prayer. Maybe that’s the cure for a critical spirit: spending more time asking the Father than evaluating people. Think of how you love giving good gifts to your own children. He loves giving more."
+    ],
+    questions: [
+      "Whose “speck” have you been focused on lately?",
+      "What “beam” in your own eye might God want to address first?",
+      "What have you stopped asking God for?"
+    ],
+    prayer: "Ask God for something specific, the way a child asks a loving father. Then knock again on a door you’ve stopped knocking on." },
+  { id: "lnt-w07", track: "w", season: "lent", date: "2027-02-18",
+    title: "A house on the rock", refs: "MAT 7:15-29",
+    context: [
+      "Jesus ends the Sermon with warnings: about false prophets known by their fruit, and about people who say “Lord, Lord” and even do mighty works in his name but never really knew him.",
+      "Then the closing story: two builders. Both hear his words. One puts them into practice and builds on rock; the other doesn’t, and builds on sand. The same storm hits both houses. Only one stands. The crowds are amazed, because he teaches with authority."
+    ],
+    soul: [
+      "Verse 22 is sobering for people in ministry: prophesying, casting out demons, doing many mighty works, and yet not knowing Jesus. It’s possible to be busy for him without being with him.",
+      "Both builders heard the words. The difference was doing them. You hear more Scripture than most people ever will. This week of the Sermon on the Mount isn’t about collecting insight. Which one teaching is Jesus asking you to actually live?"
+    ],
+    voice: "Andy Stanley writes in The Principle of the Path that direction, not intention, determines destination. Good intentions about Jesus’ words don’t build a house; small daily obedience does.",
+    questions: [
+      "What has Jesus said to you this week that you need to put into practice?",
+      "Are there storms right now that are testing what your house is built on?",
+      "In what ways might you be doing things for Jesus without being with him?"
+    ],
+    prayer: "Choose one teaching from Matthew 5–7 to practice this week. Tell Jesus what it is, and ask for grace to build on it." },
+  { id: "lnt-w08", track: "w", season: "lent", date: "2027-02-19",
+    title: "What you are doing is not good", refs: "EXO 18",
+    context: [
+      "After the exodus, Moses’ father-in-law Jethro, a priest of Midian, visits the camp and brings Moses’ wife and sons. He rejoices at what God has done. Then he watches Moses at work: sitting alone from morning to evening while the people line up for him to settle their disputes.",
+      "Jethro says, “The thing that you do is not good. You will surely wear away… for the thing is too heavy for you. You are not able to perform it yourself alone.” He advises Moses to appoint capable, trustworthy leaders over groups, and to keep only the hardest cases. Moses listens."
+    ],
+    soul: [
+      "Moses wasn’t doing anything sinful. He was faithfully serving God’s people. And it still was “not good.” Burnout often comes from good work done alone, at a pace no one can sustain.",
+      "Notice too that Jethro came with Moses’ family. Sometimes the people who love you see what the work is doing to you before you do. Who are your Jethros, and are you listening to them?"
+    ],
+    voice: "John Maxwell’s Law of Explosive Growth says that leading followers adds, but developing leaders multiplies. Jethro taught Moses that lesson thousands of years earlier.",
+    questions: [
+      "What are you carrying alone that is “too heavy” for you?",
+      "Who could you share part of your load with, and what keeps you from doing it?",
+      "Who are the Jethros in your life, and what have they been trying to tell you?"
+    ],
+    prayer: "Tell God honestly what feels too heavy right now. Ask him to show you one thing you could share, and the person you could share it with." },
+  { id: "lnt-sab02", track: "sab", season: "lent", date: "2027-02-20", title: "Taste and see", refs: "PSA 34",
+    note: "David wrote this after a frightening, humiliating escape, when he pretended to be insane to get away (see the title). It’s full of praise and of comfort: “The LORD is near to those who have a broken heart.”",
+    prompt: "Read verse 8. Then eat something slowly today, really tasting it, as a small reminder that the LORD is good." },
+  { id: "lnt-sun02", track: "sun", season: "lent", date: "2027-02-21",
+    title: "As the deer pants", refs: "PSA 42",
+    soul: [
+      "The writer remembers leading worship: “how I used to go with the crowd, and led them to God’s house” (verse 4). Now he is far away and downcast. Even worship leaders have seasons when the thirst is greater than the joy.",
+      "Notice how he talks to his own soul: “Why are you in despair, my soul?… Hope in God!” Sometimes faith means preaching to yourself before you preach to anyone else."
+    ],
+    questions: [ "What do you need to say to your own soul this morning?" ],
+    prayer: "“God, my soul thirsts for you, the living God. I’ll hope in you today, and I’ll still praise you.”" },
+  { id: "lnt-w09", track: "w", season: "lent", date: "2027-02-22",
+    title: "Too heavy for me", refs: "NUM 11:4-30",
+    context: [
+      "In the wilderness the people grow sick of manna and cry for meat, remembering the fish and cucumbers of Egypt. Moses breaks down and prays one of the rawest prayers in the Bible: “I am not able to bear all this people alone, because it is too heavy for me.” He even asks God to take his life.",
+      "God doesn’t rebuke him. He tells Moses to gather seventy elders, and he puts some of the Spirit that was on Moses on them, “that you don’t bear it yourself alone.” When two men prophesy outside the camp and Joshua wants them stopped, Moses says, “I wish that all the LORD’s people were prophets.”"
+    ],
+    soul: [
+      "Leaders sometimes carry other people’s complaints as if they were personal failures. Moses was worn out by grumbling he couldn’t fix. And God met his despair with kindness and with partners, not lectures.",
+      "Then there’s Moses’ generosity at the end. He doesn’t need to be the only one with the Spirit. When the load is shared, insecurity can give way to joy that others are being used by God."
+    ],
+    voice: "Ruth Haley Barton’s Strengthening the Soul of Your Leadership walks through Moses’ life. She shows how leaders come to the end of themselves, and how that’s often where God meets them most deeply.",
+    questions: [
+      "Whose complaints are you carrying as if they were your burden to fix?",
+      "When did you last pray as honestly as Moses did here?",
+      "Is there anyone whose ministry you could celebrate rather than control?"
+    ],
+    prayer: "Pray your own version of verse 14, as honestly as Moses did. Then ask God for the people who will help carry the load." },
+  { id: "lnt-w10", track: "w", season: "lent", date: "2027-02-23",
+    title: "Show me your glory", refs: "EXO 33:7-23",
+    context: [
+      "Outside the camp Moses pitched a tent of meeting. When he went in, the pillar of cloud came down, and “the LORD spoke to Moses face to face, as a man speaks to his friend.” Young Joshua stayed at the tent even after Moses left.",
+      "After Israel’s rebellion with the golden calf, God offers to send an angel ahead of them instead of going himself. Moses refuses: “If your presence doesn’t go with me, don’t carry us up from here.” Then he asks for more: “Please show me your glory.” God hides him in a cleft of the rock and passes by."
+    ],
+    soul: [
+      "Moses was offered success without God’s presence: the promised land, an angel escort, victory. He said no. Every leader is offered that deal in some form. A growing church, a good reputation, results, all without real closeness to God.",
+      "God’s answer to Moses is one of the kindest promises in Scripture: “My presence will go with you, and I will give you rest.” Presence and rest come together."
+    ],
+    voice: "A.W. Tozer’s The Pursuit of God is one long echo of Moses’ prayer. Tozer believed that God wants to be known, and that those who long for him will find he is already pursuing them.",
+    questions: [
+      "Would you rather have success without God’s presence, or his presence without success? Be honest.",
+      "What does your own “tent of meeting” look like these days?",
+      "What would you want to ask, if you prayed, “Show me your glory”?"
+    ],
+    prayer: "Pray Moses’ words: “If your presence doesn’t go with me, don’t carry us up from here.” Then receive verse 14 as God’s promise to you." },
+  { id: "lnt-w11", track: "w", season: "lent", date: "2027-02-24",
+    title: "Fed by ravens", refs: "1KI 17",
+    context: [
+      "Israel’s King Ahab and his wife Jezebel have led the nation into worship of Baal, the Canaanite storm god believed to bring rain. Elijah appears out of nowhere and announces there will be no dew or rain except by his word. It’s a direct challenge to Baal on his own turf.",
+      "Then God sends Elijah into hiding. Ravens bring him bread and meat by a brook. When the brook dries up, God sends him to a starving widow in Zarephath, in Jezebel’s home country. Her jar of flour and jug of oil don’t run out. Later Elijah prays, and her son is raised to life."
+    ],
+    soul: [
+      "Before the great public showdown on Mount Carmel came years of hidden dependence. Elijah was fed by unclean birds and by a foreign widow who had almost nothing. God trained his prophet in the school of daily bread.",
+      "Some seasons feel like the brook drying up. What sustained you before is gone. Notice that God’s provision didn’t stop; it moved. Sometimes it comes from the most unexpected people."
+    ],
+    questions: [
+      "Is there a brook in your life that has dried up?",
+      "Who are the unexpected people God has used to sustain you?",
+      "What is God teaching you in your hidden season right now?"
+    ],
+    prayer: "Thank God for the ways he has provided for you, especially the surprising ones. If a brook has dried up, ask him where he is leading you next." },
+  { id: "lnt-w12", track: "w", season: "lent", date: "2027-02-25",
+    title: "Fire on Carmel", refs: "1KI 18:1-40",
+    context: [
+      "After three years of drought, Elijah challenges 450 prophets of Baal to a contest on Mount Carmel. Each side will prepare a sacrifice, and the god who answers by fire is God. Elijah asks the people, “How long will you waver between the two sides?” They don’t answer a word.",
+      "Baal’s prophets shout and dance and cut themselves all day. Nothing. Elijah rebuilds the LORD’s broken altar, soaks it with water three times, and prays a short, simple prayer. Fire falls and consumes everything. The people fall on their faces: “The LORD, he is God!”"
+    ],
+    soul: [
+      "Notice the contrast in prayer. Baal’s prophets were loud, frantic and long. Elijah’s prayer took less than a minute. Prayer isn’t effective because of its volume or effort. It rests on who God is.",
+      "And notice what Elijah did first: he repaired the altar that had been torn down. Before fire falls, the broken places of worship need rebuilding. Is there an altar in your life that needs repair?"
+    ],
+    questions: [
+      "Where might you be “wavering between two sides” right now?",
+      "Is there a neglected altar, a practice or a place of worship, that you need to rebuild?",
+      "Do your prayers lean more toward frantic effort or simple trust?"
+    ],
+    prayer: "Pray a short, simple prayer like Elijah’s, about something that matters to you. Then rest in the knowledge that God hears." },
+  { id: "lnt-w13", track: "w", season: "lent", date: "2027-02-26",
+    title: "Under the juniper tree", refs: "1KI 18:41-19:8",
+    context: [
+      "On Carmel, Elijah bows with his face between his knees while his servant looks toward the sea seven times. Finally “a small cloud, like a man’s hand” rises, and the rain comes. Then, filled with God’s power, he runs ahead of Ahab’s chariot all the way to Jezreel. It is the high point of his ministry.",
+      "Next, Jezebel threatens his life, and Elijah runs a day into the wilderness. He sits under a juniper tree (a desert shrub) and prays to die: “It is enough.” He falls asleep. An angel touches him: “Arise and eat!” He eats and sleeps again. The angel comes back: “Arise and eat, because the journey is too great for you.”"
+    ],
+    soul: [
+      "The crash after the mountaintop is real. Many pastors know the Monday after a big Sunday, the emptiness after Easter or a building campaign. Elijah went from fire from heaven to wanting to die in about a day.",
+      "Notice God’s first response to his prophet’s despair: sleep and food. No lecture, no theology lesson. Just rest, a meal and a gentle touch, twice. Sometimes the most spiritual thing you can do is take a nap and eat a good meal."
+    ],
+    voice: "Pete Scazzero writes that our bodies and emotions are part of our spiritual life, not separate from it. God’s care for Elijah began with his body.",
+    questions: [
+      "Have you experienced a crash after a high point? What did it feel like?",
+      "How are you doing physically right now: sleep, food, rest?",
+      "Is there a “juniper tree” season you need to tell God about?"
+    ],
+    prayer: "Tell God honestly if you are tired or discouraged. Then hear the angel’s words for yourself: the journey is too great for you, so rest and eat." },
+  { id: "lnt-sab03", track: "sab", season: "lent", date: "2027-02-27", title: "Delight yourself in the LORD", refs: "PSA 37:1-11",
+    note: "A wisdom psalm for anyone tempted to fret about others who seem to prosper. Its answer: trust, delight, commit, rest, wait.",
+    prompt: "Read verses 3–7. Choose one of the verbs (trust, delight, commit, rest, wait) and let it be your word for today." },
+  { id: "lnt-sun03", track: "sun", season: "lent", date: "2027-02-28",
+    title: "To you I lift up my soul", refs: "PSA 25",
+    soul: [
+      "This psalm is an acrostic in Hebrew; each verse starts with the next letter of the alphabet. It’s a prayer from A to Z for guidance: “Show me your ways, LORD. Teach me your paths.”",
+      "Before you teach anyone this morning, become the learner. Ask God to teach you. The best teachers stay students."
+    ],
+    questions: [ "What do you need God to teach you right now?" ],
+    prayer: "“To you, LORD, I lift up my soul. Show me your ways and teach me your paths, today and in all I say.”" },
+  { id: "lnt-w14", track: "w", season: "lent", date: "2027-03-01",
+    title: "A still small voice", refs: "1KI 19:9-21",
+    context: [
+      "Strengthened by the angel’s food, Elijah travels forty days to Mount Horeb (Sinai), where God met Moses. He hides in a cave. God asks, “What are you doing here, Elijah?” Elijah pours out his complaint: he alone is left, and they want to kill him.",
+      "God tells him to stand on the mountain. A wind tears rocks apart, then an earthquake, then fire, “but the LORD was not in” them. Then comes “a still small voice.” God asks the same question again, then gives Elijah new work and a companion: Elisha. And he corrects him: seven thousand in Israel have not bowed to Baal."
+    ],
+    soul: [
+      "Elijah expected God in the dramatic. God came in a whisper. Pastors live surrounded by noise: wind, earthquakes and fires of every kind. Hearing the still small voice takes stillness.",
+      "Notice the cure for Elijah’s “I alone am left”: an honest conversation, a fresh assignment and a friend. And the truth that he was never as alone as he felt."
+    ],
+    voice: "Henri Nouwen’s The Way of the Heart, written for ministers, centers on three practices: solitude, silence and prayer. Like Elijah in the cave, we often only hear God when the noise stops.",
+    questions: [
+      "If God asked you, “What are you doing here?”, how would you answer?",
+      "Where do you expect God to show up dramatically, and might he be whispering instead?",
+      "In what ways do you feel “I alone am left,” and is that really true?"
+    ],
+    prayer: "Sit in silence for a few minutes. Don’t ask for anything. Just listen for the still small voice." },
+  { id: "lnt-w15", track: "w", season: "lent", date: "2027-03-02",
+    title: "Passing the mantle", refs: "2KI 2:1-15",
+    context: [
+      "Elijah’s ministry is ending. Elisha refuses to leave his side, though Elijah tests him three times, and prophets along the way remind him that his master is about to be taken. At the Jordan, Elijah strikes the water with his cloak, and they cross on dry ground.",
+      "Elijah asks, “Ask what I shall do for you, before I am taken from you.” Elisha asks for “a double portion of your spirit,” the inheritance of a firstborn son. A chariot of fire appears and Elijah is taken up in a whirlwind. Elisha picks up the fallen mantle, strikes the Jordan, and asks, “Where is the LORD, the God of Elijah?” The water parts."
+    ],
+    soul: [
+      "Every leader eventually hands something on. Elijah’s greatest work might have been this relationship: the young man who wouldn’t leave him. Who are you investing in who will carry the mantle after you?",
+      "Then think of the other side. Who passed a mantle to you? Elisha’s question is a good one for us: not “Where is Elijah?” but “Where is the LORD, the God of Elijah?” The leaders who shaped you were pointing past themselves."
+    ],
+    questions: [
+      "Who are you pouring your life into who might carry on after you?",
+      "Who passed a mantle to you, and have you thanked them or thanked God for them?",
+      "Where do you need to ask, “Where is the LORD, the God of Elijah?” in your own season?"
+    ],
+    prayer: "Thank God for the people who handed you faith and calling. Then pray, by name, for someone you’re investing in now." },
+  { id: "lnt-w16", track: "w", season: "lent", date: "2027-03-03",
+    title: "Running the other way", refs: "JON 1",
+    context: [
+      "God tells Jonah to go to Nineveh, capital of Assyria, Israel’s most brutal enemy. Jonah heads to the port of Joppa and buys a ticket for Tarshish, probably in Spain, as far west as you could go. The writer repeats it twice: he fled “from the presence of the LORD.”",
+      "A violent storm hits. The pagan sailors pray to their gods while Jonah sleeps below. When the lot falls on him, Jonah admits he’s running from God and tells them to throw him overboard. They try everything else first. When he hits the water the sea goes calm, and the sailors worship the LORD."
+    ],
+    soul: [
+      "Jonah was a prophet, a professional speaker for God, and he ran. Notice the language: he “went down” to Joppa, down into the ship, down into its hold, and eventually down into the sea. Running from God is always a downward path.",
+      "Ironically, the pagan sailors come off better than the prophet. They pray, they show compassion, they worship. God can work through anyone, and sometimes the people outside the church are more open to him than those inside."
+    ],
+    voice: "Tim Keller’s The Prodigal Prophet reads Jonah as a story about two kinds of running from God: running away in rebellion, and running away while staying religious.",
+    questions: [
+      "Is there anything God is asking of you that you’re avoiding?",
+      "What does your “Tarshish” look like: the place you go to escape?",
+      "Who are the “sailors” in your life, people outside the church God might be reaching?"
+    ],
+    prayer: "Ask God gently to show you if there’s anything you’re running from. If something comes to mind, tell him honestly how you feel about it." },
+  { id: "lnt-w17", track: "w", season: "lent", date: "2027-03-04",
+    title: "A prayer from the deep", refs: "JON 2",
+    context: [
+      "God appoints a great fish to swallow Jonah, and he spends three days and nights inside. From there he prays. His prayer is woven from the Psalms: phrases like “out of the belly of Sheol I cried” and “the waters surrounded me” echo prayers he must have known by heart.",
+      "He ends with thanksgiving and a vow: “Salvation belongs to the LORD.” Then God speaks to the fish, and it spits Jonah onto dry land. Jesus later points to Jonah’s three days as a sign of his own death and resurrection (Matthew 12:40)."
+    ],
+    soul: [
+      "When Jonah hit bottom, the Psalms he’d memorized came back to him. That’s one gift of a daily life in Scripture: in the dark, the words are already inside you, ready to become your prayer.",
+      "Notice that Jonah gives thanks before he’s out of the fish. That’s faith: praising God while still in the belly of the trouble, because “salvation belongs to the LORD.”"
+    ],
+    questions: [
+      "What Scriptures have come back to you in hard seasons?",
+      "Is there a place where you need to give thanks before the rescue comes?",
+      "Where do you feel “in the deep” right now?"
+    ],
+    prayer: "Pray Jonah 2:9 out loud: “Salvation belongs to the LORD.” Then thank God for one rescue you are still waiting to see." },
+  { id: "lnt-w18", track: "w", season: "lent", date: "2027-03-05",
+    title: "A second time", refs: "JON 3",
+    context: [
+      "“The LORD’s word came to Jonah the second time.” Same command, same city. This time Jonah goes. Nineveh is huge, “three days’ journey across.” Jonah walks one day in and preaches a sermon that is just five words in Hebrew: “In forty days, Nineveh will be overthrown!”",
+      "To everyone’s surprise, the whole city repents, from the king down to the animals. The king covers himself in sackcloth and calls a fast. “God saw their works, that they turned from their evil way,” and he relented from the disaster."
+    ],
+    soul: [
+      "“The second time.” Those may be the most hopeful words in the book. God doesn’t discard Jonah after his failure. He gives him the same calling again. God is the God of second chances, and of third and fourth ones too.",
+      "And look at the result. Jonah’s worst sermon (short, grudging, no mention of mercy) brought the greatest revival in the Old Testament. Fruit doesn’t depend on the preacher’s eloquence. That’s humbling, and it’s freeing."
+    ],
+    questions: [
+      "Where has God given you a second chance?",
+      "Is there a calling you walked away from that God might be offering again?",
+      "How does it free you to know that fruit doesn’t depend on your eloquence?"
+    ],
+    prayer: "Thank God for the second chances he’s given you. Then ask him about anything he might be offering you “a second time.”" },
+  { id: "lnt-sab04", track: "sab", season: "lent", date: "2027-03-06", title: "I waited patiently", refs: "PSA 40",
+    note: "A psalm of rescue after a long wait: “He brought me up also out of a horrible pit… He set my feet on a rock… He has put a new song in my mouth.”",
+    prompt: "Read verses 1–3. If you have time, listen to a song based on this psalm (there are many), and let it be your prayer." },
+  { id: "lnt-sun04", track: "sun", season: "lent", date: "2027-03-07",
+    title: "Out of the depths", refs: "PSA 130",
+    soul: [
+      "One of the Songs of Ascents that pilgrims sang on the way up to Jerusalem. It begins in the depths and ends in hope: “If you, LORD, kept a record of sins, Lord, who could stand? But there is forgiveness with you.”",
+      "Then the image of waiting: “My soul longs for the Lord more than watchmen long for the morning.” Anyone who has waited through a long night knows that feeling. Morning always comes."
+    ],
+    questions: [ "What are you waiting for God to do, the way a watchman waits for morning?" ],
+    prayer: "“LORD, there is forgiveness with you. I wait for you, and I hope in your word, more than watchmen wait for the morning.”" },
+  { id: "lnt-w19", track: "w", season: "lent", date: "2027-03-08",
+    title: "Is it right for you to be angry?", refs: "JON 4",
+    context: [
+      "Nineveh is spared, and Jonah is furious. Now he reveals why he ran in the first place: “I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness.” He quotes one of Israel’s favorite descriptions of God (Exodus 34:6) as a complaint.",
+      "Jonah sits outside the city hoping for destruction. God makes a plant grow to shade him, then sends a worm to kill it. Jonah is angry enough to die. God asks, “Is it right for you to be angry?” The book ends with God’s question about the 120,000 people of Nineveh, “and also many animals.” We never hear Jonah’s answer."
+    ],
+    soul: [
+      "Jonah’s problem wasn’t that he didn’t know God was gracious. He knew it perfectly well. He just didn’t want that grace given to people he thought didn’t deserve it. That temptation is close to anyone who has served long in the church.",
+      "The book ends with a question, and that’s deliberate. The question is left open for every reader. Is there a person or group you secretly don’t want God to be kind to?"
+    ],
+    questions: [
+      "Is there anyone you resent God being gracious to?",
+      "Where has anger crept in around someone else’s blessing?",
+      "How would you answer God’s final question if he asked it of you?"
+    ],
+    prayer: "Ask God to show you any place where you resent his grace for someone else. Pray for that person or group, asking God to bless them." },
+  { id: "lnt-w20", track: "w", season: "lent", date: "2027-03-09",
+    title: "Who do you say I am?", refs: "MRK 8:27-9:1",
+    context: [
+      "We return to Mark at the turning point of the Gospel. Near Caesarea Philippi, a city full of pagan shrines and named for Caesar, Jesus asks, “But who do you say that I am?” Peter answers, “You are the Christ.”",
+      "From that moment Jesus begins to teach plainly that he must suffer, be rejected, be killed and rise again. Peter rebukes him, and Jesus rebukes Peter. Then he calls everyone: “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.”"
+    ],
+    soul: [
+      "Peter got the right answer and the wrong picture. He wanted a Messiah without a cross. Many of us want discipleship without denial: following Jesus as long as it builds the life we already wanted.",
+      "“What does it profit a man to gain the whole world and forfeit his life?” In ministry, the “world” might be a reputation, a growing church or a platform. Jesus offers something better: losing your life for his sake, and finding it."
+    ],
+    voice: "Dietrich Bonhoeffer wrote in The Cost of Discipleship that when Christ calls a man, he bids him come and die. Bonhoeffer lived that out, executed by the Nazis just weeks before the end of the war.",
+    questions: [
+      "If Jesus asked you today, “Who do you say that I am?”, what would you answer from your heart?",
+      "Where might you want a Christ without a cross?",
+      "What “world” might you be tempted to gain at the cost of your soul?"
+    ],
+    prayer: "Answer Jesus’ question in your own words, out loud if you can. Then ask him what taking up your cross looks like this week." },
+  { id: "lnt-w21", track: "w", season: "lent", date: "2027-03-10",
+    title: "I believe; help my unbelief", refs: "MRK 9:2-29",
+    context: [
+      "Jesus takes Peter, James and John up a high mountain, and he is transfigured: his clothes become dazzling white, and Moses and Elijah appear with him. A voice comes from the cloud: “This is my beloved Son. Listen to him.” Then suddenly they see only Jesus.",
+      "At the bottom of the mountain, chaos. The other disciples have failed to free a boy from a violent spirit. His father says, “If you can do anything…” Jesus answers, “If you can believe, all things are possible to him who believes.” The father cries out with tears, “I believe. Help my unbelief!” Jesus heals the boy."
+    ],
+    soul: [
+      "Mountaintop glory, then a valley of failure and argument. That’s the rhythm of ministry. Some days you see Jesus shining; the next you can’t seem to help anyone. Jesus is Lord of both places.",
+      "The father’s prayer may be the most honest in the Bible. Faith and doubt mixed together, offered to Jesus. He didn’t require pure faith first. He healed the boy in response to a mixed, tearful, honest cry."
+    ],
+    questions: [
+      "Where are you mixing belief and unbelief right now?",
+      "When did you last hear God say, “Listen to him”?",
+      "Is there a failure that left you feeling like the disciples at the foot of the mountain?"
+    ],
+    prayer: "Pray the father’s prayer about something specific: “I believe. Help my unbelief.” Let it be honest, even if it’s mixed." },
+  { id: "lnt-w22", track: "w", season: "lent", date: "2027-03-11",
+    title: "Who is the greatest?", refs: "MRK 9:30-50",
+    context: [
+      "For the second time, Jesus tells the disciples he will be betrayed, killed and raised. They don’t understand and are afraid to ask. On the road, they argue about who is the greatest. When Jesus asks what they were discussing, they go silent.",
+      "He sits down and says, “If any man wants to be first, he shall be last of all, and servant of all.” Then he takes a child into his arms. Children had almost no status in that world. Welcoming one, he says, is welcoming him."
+    ],
+    soul: [
+      "The timing is painful. Jesus has just talked about his death, and his friends are arguing about rank. Their silence when he asks says it all. They knew.",
+      "Ministry has its own ladders: titles, platforms, who gets asked to speak. Jesus doesn’t answer the argument with a lecture. He picks up a child. Greatness in his kingdom looks like making room for someone who can do nothing for you."
+    ],
+    voice: "C.S. Lewis wrote in Mere Christianity that pride is essentially competitive: it gets no pleasure from having something, only from having more of it than the next person.",
+    questions: [
+      "Where do you notice yourself comparing your ranking with others?",
+      "Who is the “child” in your world, someone who can’t do anything for you, that you could welcome this week?",
+      "What would you go silent about if Jesus asked what you’ve been thinking on the road?"
+    ],
+    prayer: "Confess any place where you’ve been arguing about greatness, even silently. Ask Jesus to show you who to serve this week." },
+  { id: "lnt-w23", track: "w", season: "lent", date: "2027-03-12",
+    title: "Let the children come", refs: "MRK 10:1-31",
+    context: [
+      "People bring children to Jesus, and the disciples try to stop them. Jesus is indignant: “Allow the little children to come to me!… for God’s Kingdom belongs to such as these.” He takes them in his arms and blesses them.",
+      "Then a rich man runs up and kneels: what must he do to inherit eternal life? He has kept the commandments since his youth. Mark adds: “Jesus looking at him loved him.” Jesus tells him to sell everything, give to the poor, and follow. The man leaves sad, because he had great possessions."
+    ],
+    soul: [
+      "Two scenes, side by side. Children who bring nothing and receive the Kingdom; a successful man who has everything and walks away. The Kingdom is received with open, empty hands.",
+      "Don’t miss Mark’s little detail: Jesus loved him. The hard word came from love. When Jesus asks for something difficult, he isn’t being harsh. He’s inviting you to something better, and he’s looking at you with love as he asks."
+    ],
+    questions: [
+      "What do you have trouble letting go of to follow Jesus fully?",
+      "How do you receive God’s Kingdom more like a child?",
+      "How does it change things to know Jesus looks at you with love when he asks something hard?"
+    ],
+    prayer: "Picture Jesus looking at you with love. Ask him what “one thing” you lack, and listen without defending yourself." },
+  { id: "lnt-sab05", track: "sab", season: "lent", date: "2027-03-13", title: "Great is the LORD", refs: "PSA 145",
+    note: "David’s great alphabet of praise, the last psalm attributed to him. It moves from God’s greatness to his tenderness: “The LORD is gracious, merciful, slow to anger… The LORD is near to all those who call on him.”",
+    prompt: "Read it slowly and choose one description of God that you want to carry through today. Notice it wherever you see it." },
+  { id: "lnt-sun05", track: "sun", season: "lent", date: "2027-03-14",
+    title: "Teach me your way", refs: "PSA 86",
+    soul: [
+      "David calls himself “poor and needy” at the start of this prayer, a king who knows he needs God. Then he asks for something every leader needs: “Teach me your way, LORD. I will walk in your truth. Make my heart undivided to fear your name.”",
+      "An undivided heart. Sunday pulls a pastor in many directions. Before the pulling begins, ask God to gather your heart into one."
+    ],
+    questions: [ "Where is your heart divided this morning?" ],
+    prayer: "“Teach me your way, LORD. Make my heart undivided today, so I can walk in your truth with the people I serve.”" },
+  { id: "lnt-w24", track: "w", season: "lent", date: "2027-03-15",
+    title: "Not to be served, but to serve", refs: "MRK 10:32-52",
+    context: [
+      "On the road to Jerusalem, Jesus walks ahead of his frightened disciples and tells them a third time that he will die and rise. Immediately afterward, James and John ask for the best seats in his glory. The other ten are angry with them.",
+      "Jesus says that among his followers, “whoever wants to become great among you shall be your servant.” Then: “the Son of Man also came not to be served but to serve, and to give his life as a ransom for many.” Leaving Jericho, a blind beggar named Bartimaeus shouts for mercy. Jesus stops and asks, “What do you want me to do for you?”"
+    ],
+    soul: [
+      "Jesus asks James and John and Bartimaeus the same question: “What do you want me to do for you?” (verses 36 and 51). The brothers ask for status. The blind man asks to see. Only one request gets granted.",
+      "Leaders can slowly come to expect to be served: the parking spot, the deference, the first word. Jesus defines leadership as giving your life away. He came to serve you before he ever asked you to serve anyone."
+    ],
+    voice: "Henri Nouwen’s In the Name of Jesus, written for Christian leaders, names three temptations that Jesus himself resisted: to be relevant, to be popular and to be powerful. Nouwen calls leaders instead to prayer, ministry together and being led.",
+    questions: [
+      "If Jesus asked you today, “What do you want me to do for you?”, what would you say?",
+      "Where have you come to expect to be served?",
+      "What does serving look like at home this week, not just at church?"
+    ],
+    prayer: "Answer Jesus’ question honestly. Then thank him that he came to serve you, and ask him to show you one person to serve today." },
+  { id: "lnt-w25", track: "w", season: "lent", date: "2027-03-16",
+    title: "A house of prayer", refs: "MRK 11:12-33",
+    context: [
+      "Jesus has entered Jerusalem (we’ll read that on Palm Sunday). The next morning he curses a fig tree full of leaves but with no fruit. Then he enters the temple and drives out the merchants and money changers. They had filled the Court of the Gentiles, the one place non-Jews could pray.",
+      "He quotes Isaiah: “My house will be called a house of prayer for all the nations,” and Jeremiah: “you have made it a den of robbers.” The next morning the fig tree has withered. Jesus says, “Have faith in God,” and teaches about prayer and forgiveness."
+    ],
+    soul: [
+      "The fig tree and the temple go together. Both looked impressive. Both had leaves, but no fruit. Religion can look healthy and busy while missing what it was for: prayer, and welcome for outsiders.",
+      "This is a passage for anyone who leads a church. What in your ministry might be crowding out the people who need to come in and pray? And for you personally: is your own life a house of prayer, or mostly a house of activity?"
+    ],
+    questions: [
+      "Is there any part of your church’s life that looks fruitful but isn’t?",
+      "Is your own life more a house of prayer, or a house of busyness?",
+      "Is there someone you need to forgive before you pray (verse 25)?"
+    ],
+    prayer: "Ask Jesus to walk through your life the way he walked through the temple, gently overturning what doesn’t belong. Then forgive anyone you need to." },
+  { id: "lnt-w26", track: "w", season: "lent", date: "2027-03-17",
+    title: "Give to God what is God’s", refs: "MRK 12:1-17",
+    context: [
+      "Jesus tells a pointed parable about tenant farmers who refuse to give the vineyard owner his share. They beat his servants and finally kill his beloved son. The religious leaders know the story is about them.",
+      "They try to trap him: should Jews pay taxes to Caesar? Jesus asks for a denarius. Whose image is on it? Caesar’s. “Give to Caesar the things that are Caesar’s, and to God the things that are God’s.” They are amazed."
+    ],
+    soul: [
+      "The coin bore Caesar’s image, so it belonged to Caesar. What bears God’s image? You do (Genesis 1:27). Jesus’ answer goes far beyond taxes. Give yourself, all of yourself, back to the One whose image you carry.",
+      "The parable is a warning for leaders: the tenants forgot the vineyard wasn’t theirs. The church you serve isn’t yours, either. You’re a tenant, caring for the Owner’s vineyard. That’s a weight, and it’s also a relief."
+    ],
+    questions: [
+      "What parts of yourself are you holding back from God?",
+      "Where might you be treating the ministry as yours rather than God’s?",
+      "How does it feel to know you carry God’s image?"
+    ],
+    prayer: "Offer yourself to God, part by part: your mind, your time, your body, your relationships, your work. Give him what bears his image." },
+  { id: "lnt-w27", track: "w", season: "lent", date: "2027-03-18",
+    title: "The widow’s two coins", refs: "MRK 12:18-44",
+    context: [
+      "More challenges in the temple courts. Sadducees, who denied the resurrection, pose a trick question. Then a scribe asks sincerely which commandment is most important. Jesus answers: love God with all your heart, soul, mind and strength, and love your neighbor as yourself. He tells the scribe, “You are not far from God’s Kingdom.”",
+      "Then he warns about scribes who love long robes, greetings in the marketplace, the best seats, and long public prayers, while they “devour widows’ houses.” Right after, he watches a poor widow put two tiny coins in the temple treasury. She gave “all that she had to live on.”"
+    ],
+    soul: [
+      "Jesus’ warning about the scribes is a warning to religious leaders, people who are respected, greeted and given the best seats. The danger isn’t the robes. It’s loving them, and losing sight of the vulnerable.",
+      "Then Jesus notices what no one else would: a poor woman’s two coins. He sees the hidden, costly faithfulness that never makes the announcements. He sees yours too."
+    ],
+    voice: "Andy Stanley has often said that leaders should do for one what they wish they could do for everyone. Jesus noticed one widow in a crowded temple.",
+    questions: [
+      "Which part of the scribes’ description do you need to watch in yourself?",
+      "Who are the “widows” in your church who might be overlooked?",
+      "What would it mean for you to give God “all” this week?"
+    ],
+    prayer: "Pray the great commandment slowly, asking God to grow your love for him in each area: heart, soul, mind, strength. Then pray for someone easily overlooked." },
+  { id: "lnt-w28", track: "w", season: "lent", date: "2027-03-19",
+    title: "Stay awake", refs: "MRK 13",
+    context: [
+      "As they leave the temple, a disciple admires its massive stones. Herod’s temple was one of the wonders of the ancient world. Jesus says not one stone will be left on another. It was destroyed by Rome in A.D. 70, about forty years later.",
+      "On the Mount of Olives, Jesus speaks of wars, earthquakes, persecution and the coming of the Son of Man. He promises that “heaven and earth will pass away, but my words will not pass away.” No one knows the day or hour, so his final word is simple: “What I tell you, I tell all: Watch!”"
+    ],
+    soul: [
+      "Everything that looks permanent, even the temple, will pass. Only Jesus’ words remain. That is sobering for anyone building something: a church, a ministry, a legacy. Build on what won’t pass away.",
+      "Jesus doesn’t ask us to predict the future. He asks us to stay awake: alert, faithful and prayerful in ordinary days. Next week, in Gethsemane, the disciples will fall asleep. Lent ends with this call: keep watch."
+    ],
+    questions: [
+      "What are you building that might not last, and what will?",
+      "In what ways have you become spiritually drowsy?",
+      "As Holy Week approaches, how do you want to “watch” with Jesus?"
+    ],
+    prayer: "Ask Jesus to wake you up to his presence in ordinary days. Then ask him how to keep watch with him through Holy Week." },
+  { id: "lnt-sab06", track: "sab", season: "lent", date: "2027-03-20", title: "The spring of life", refs: "PSA 36",
+    note: "A psalm that sets human wickedness next to the wide love of God: “Your loving kindness, LORD, is in the heavens… For with you is the spring of life. In your light we will see light.”",
+    prompt: "Read verses 5–9 slowly. Tomorrow is Palm Sunday. Rest today under “the shadow of your wings” before Holy Week begins." },
 
   /* ───────────── HOLY WEEK & EASTER ───────────── */
   { id: "hw-sun01", track: "sun", season: "holyweek", date: "2027-03-21", title: "Your King comes, humble", refs: "ZEC 9:9-10; MRK 11:1-11" },
