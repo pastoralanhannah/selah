@@ -256,22 +256,163 @@ window.PLAN = {
     prayer: "Sit with verse 19 for a minute. Then thank God, simply, for coming to you." },
 
   /* ───────────── CHRISTMAS ───────────── */
-  { id: "chr-w01", track: "w", season: "christmas", date: "2026-12-25", title: "The Word became flesh", refs: "JHN 1:1-18" },
+  { id: "chr-w01", track: "w", season: "christmas", date: "2026-12-25",
+    title: "The Word became flesh", refs: "JHN 1:1-18",
+    context: [
+      "John begins his Gospel the way Genesis begins: “In the beginning.” Before Bethlehem, before creation, the Word already was. Then comes the most astonishing sentence in the Bible: “The Word became flesh and lived among us.”",
+      "The Greek word for “lived” means to pitch a tent. It looks back to the tabernacle, the tent where God’s glory lived among Israel in the wilderness. In Jesus, God pitched his tent in our neighborhood."
+    ],
+    soul: [
+      "Christmas Day for a pastor can be strangely full: services just finished, family arriving, the quiet tiredness after a big week. John doesn’t ask you to feel anything in particular this morning. He simply tells you what is true. The light shines in the darkness, and the darkness hasn’t overcome it.",
+      "Verse 16 may be the best gift under the tree: “From his fullness we all received grace upon grace.” Not grace once, then effort. Grace on top of grace, like waves. Today you get to receive."
+    ],
+    voice: "Eugene Peterson’s paraphrase of verse 14 is well loved: the Word “moved into the neighborhood.”",
+    questions: [
+      "Where do you most need to know that God has moved into your neighborhood, into your actual life?",
+      "What darkness are you carrying into this Christmas that the light has not been overcome by?",
+      "How can you simply receive “grace upon grace” today, with nothing to give back?"
+    ],
+    prayer: "Read verse 14 slowly. Then thank Jesus, in your own words, for coming all the way to you. Ask him to make himself at home in your home today." },
   { id: "chr-sab01", track: "sab", season: "christmas", date: "2026-12-26", title: "What is man?", refs: "PSA 8",
     note: "A night-sky psalm. David looks at the stars and wonders why God would care for people at all.",
     prompt: "If you can, step outside tonight or look out a window. Read verses 3–4 and let the wonder be enough." },
-  { id: "chr-sun01", track: "sun", season: "christmas", date: "2026-12-27", title: "In him all things hold together", refs: "COL 1:15-20" },
-  { id: "chr-w02", track: "w", season: "christmas", date: "2026-12-28", title: "Wise men and a hard road", refs: "MAT 2" },
-  { id: "chr-w03", track: "w", season: "christmas", date: "2026-12-29", title: "Simeon and Anna, who waited", refs: "LUK 2:21-40" },
-  { id: "chr-w04", track: "w", season: "christmas", date: "2026-12-30", title: "In my Father’s house", refs: "LUK 2:41-52" },
-  { id: "chr-w05", track: "w", season: "christmas", date: "2026-12-31", title: "Teach us to number our days", refs: "PSA 90; ECC 3:1-15" },
-  { id: "chr-w06", track: "w", season: "christmas", date: "2027-01-01", title: "New every morning", refs: "LAM 3:19-33; ISA 43:16-21" },
+  { id: "chr-sun01", track: "sun", season: "christmas", date: "2026-12-27",
+    title: "In him all things hold together", refs: "COL 1:15-20",
+    soul: [
+      "These six verses may be one of the earliest Christian hymns. Paul sent them to a small church in Colossae that he had never visited. The baby of Christmas is “before all things, and in him all things are held together.”",
+      "The Sunday after Christmas is often a tired one. You don’t have to hold the church together this morning, or your family, or yourself. He already is."
+    ],
+    questions: [ "What are you trying to hold together today that Jesus is already holding?" ],
+    prayer: "“Jesus, you hold all things together. Hold me together this morning, and hold the people I serve.”" },
+  { id: "chr-w02", track: "w", season: "christmas", date: "2026-12-28",
+    title: "Wise men and a hard road", refs: "MAT 2",
+    context: [
+      "The Magi were probably astrologer-priests from Persia or Babylon, hundreds of miles to the east. Their gifts were royal ones, and Isaiah 60:6 had pictured nations bringing “gold and frankincense.” Myrrh, used in burial, hints at the cross.",
+      "Herod the Great was famous for paranoia; he had members of his own family killed. December 28 is remembered in much of the church as the day of the Holy Innocents, the boys of Bethlehem. Jesus’ family fled to Egypt as refugees."
+    ],
+    soul: [
+      "Christmas cards stop at the star and the gifts. Matthew keeps going, into grief, danger and a night escape. The same chapter holds “exceedingly great joy” and “weeping and great mourning.” That’s honest, and it’s what ministry is like.",
+      "Notice the Magi too: “they went back to their own country another way.” People who truly meet Jesus don’t go home the same way they came."
+    ],
+    voice: "Tim Keller’s book Hidden Christmas lingers on this side of the story: God entering a world of real danger and grief.",
+    questions: [
+      "Where are joy and grief sitting side by side in your life this Christmas?",
+      "What “gift” do you want to offer Jesus as this year ends?",
+      "What would it look like to go home “another way” this year?"
+    ],
+    prayer: "Pray for those who are grieving this Christmas, including anyone close to you. Then offer Jesus one gift, specifically and simply." },
+  { id: "chr-w03", track: "w", season: "christmas", date: "2026-12-29",
+    title: "Simeon and Anna, who waited", refs: "LUK 2:21-40",
+    context: [
+      "Forty days after the birth, Mary and Joseph brought Jesus to the temple, as the Law required (Leviticus 12). Their offering of two birds was the one allowed for families who couldn’t afford a lamb. They brought the Lamb instead.",
+      "Simeon and Anna had spent years in that temple, watching and praying. Anna had been a widow for decades. Luke’s wording can mean she was 84, or that she had been widowed for 84 years. Either way, it was a long faithfulness."
+    ],
+    soul: [
+      "Simeon took the baby in his arms and said, “Now you are releasing your servant, Master, according to your word, in peace.” A lifetime of waiting ended in holding Jesus. That’s a beautiful way to finish anything.",
+      "Most of ministry, and most of life with God, looks like Simeon and Anna: showing up, praying, waiting, for a long time. They’re a picture of finishing well. Not with a platform, but with Jesus in their arms."
+    ],
+    voice: "Peterson’s “long obedience in the same direction” is written all over these two lives.",
+    questions: [
+      "What would finishing well look like for you, in ministry and in life?",
+      "Is there someone older in faith whose quiet faithfulness you could learn from, or thank, this week?",
+      "What are you still waiting for God to do, and how are you waiting?"
+    ],
+    prayer: "Pray Simeon’s prayer, verses 29–32, slowly. Ask God for a long faithfulness, and for the grace to finish well." },
+  { id: "chr-w04", track: "w", season: "christmas", date: "2026-12-30",
+    title: "In my Father’s house", refs: "LUK 2:41-52",
+    context: [
+      "Families traveled to Jerusalem for Passover in large caravans of relatives and neighbors, which is how a twelve-year-old could be missing for a whole day before anyone noticed. It took his parents three days to find him.",
+      "His answer is the first thing Jesus says in the Gospels: “Didn’t you know that I must be in my Father’s house?” Then he went home with them and “was subject to them.” After this, the Gospels say nothing about him for about eighteen years."
+    ],
+    soul: [
+      "Even the Son of God grew. “Jesus increased in wisdom and stature, and in favor with God and men.” And most of that growing happened in obscurity, in a family, in ordinary work.",
+      "There’s also a parenting story here: worried parents, a child becoming his own person, a misunderstanding, and then love that holds. Mary didn’t understand, but she “kept all these sayings in her heart.”"
+    ],
+    voice: "Dallas Willard often said that grace is not opposed to effort; it is opposed to earning. Jesus’ hidden years were full of growing, not earning.",
+    questions: [
+      "Where are you being invited to grow in this season, even if nobody notices?",
+      "Is there someone in your family you don’t fully understand right now? What would it look like to keep loving them?",
+      "Where do you most feel “at home” with your Father?"
+    ],
+    prayer: "Ask God to grow you in wisdom and in favor with him in the year ahead. Pray for each person in your family by name." },
+  { id: "chr-w05", track: "w", season: "christmas", date: "2026-12-31",
+    title: "Teach us to count our days", refs: "PSA 90; ECC 3:1-15",
+    context: [
+      "Psalm 90 is the only psalm attributed to Moses. It sets our short lives against God’s forever: a thousand years are like yesterday to him. Out of that comes a simple prayer: “So teach us to count our days, that we may gain a heart of wisdom.”",
+      "Ecclesiastes 3 adds that there is a season for everything, and that God “has made everything beautiful in its time. He has also set eternity in their hearts.”"
+    ],
+    soul: [
+      "The last day of the year invites reflection. Not a performance review, but counting your days with God: what was given, what was lost, what was learned.",
+      "Moses ends Psalm 90 by asking God to “establish the work of our hands.” It’s a good prayer to pray after you’ve first counted your days honestly, and handed them back to him."
+    ],
+    voice: "John Maxwell often says the secret of your future is hidden in your daily routine. Psalm 90 says the same thing more gently: count your days.",
+    questions: [
+      "Looking back over this year, what are you most grateful to God for?",
+      "What season are you in right now, according to Ecclesiastes 3?",
+      "What one thing would you like God to teach you in the year ahead?"
+    ],
+    prayer: "Thank God for three specific gifts from this year. Name one grief and hand it to him. Then pray verse 17 over the year ahead." },
+  { id: "chr-w06", track: "w", season: "christmas", date: "2027-01-01",
+    title: "New every morning", refs: "LAM 3:19-33; ISA 43:16-21",
+    context: [
+      "Lamentations is a book of grief over Jerusalem’s destruction in 586 BC. Its poems are acrostics, built on the Hebrew alphabet. Right at the center of the book, in the middle of the grief, is the hope: “his mercies don’t fail. They are new every morning. Great is your faithfulness.”",
+      "Isaiah 43 remembers how God made a path through the sea in the exodus, then says, “Don’t remember the former things… Behold, I will do a new thing.”"
+    ],
+    soul: [
+      "New Year’s Day tempts us to start with resolutions. Scripture starts somewhere else: with mercy. Before you decide what you’ll do differently this year, receive what God has already decided: new mercy, every morning.",
+      "That’s what these mornings with God are for. Not intensity, but a fresh supply of mercy each day, one morning at a time."
+    ],
+    voice: "Willard’s line fits a new year well: grace is not opposed to effort, it is opposed to earning. Begin with grace, then put in the effort.",
+    questions: [
+      "What “former things” do you need to stop dwelling on as this year begins?",
+      "Where would you love to see God do “a new thing” this year, in your own soul?",
+      "What would it look like to receive God’s mercy fresh each morning this year?"
+    ],
+    prayer: "Pray verses 22–24 as your first prayer of the year. Then ask God for the one new thing you most hope for." },
   { id: "chr-sab02", track: "sab", season: "christmas", date: "2027-01-02", title: "My help comes from the LORD", refs: "PSA 121",
     note: "A pilgrim’s song for the road. Travelers sang it on the way up to Jerusalem.",
     prompt: "Read it as a blessing over the year ahead. Then rest in verse 8." },
-  { id: "chr-sun02", track: "sun", season: "christmas", date: "2027-01-03", title: "We love because he first loved us", refs: "1JN 4:7-19" },
-  { id: "chr-w07", track: "w", season: "christmas", date: "2027-01-04", title: "Arise, shine", refs: "ISA 60" },
-  { id: "chr-w08", track: "w", season: "christmas", date: "2027-01-05", title: "Water into wine", refs: "JHN 2:1-11" },
+  { id: "chr-sun02", track: "sun", season: "christmas", date: "2027-01-03",
+    title: "We love because he first loved us", refs: "1JN 4:7-19",
+    soul: [
+      "“In this is love, not that we loved God, but that he loved us.” Love starts with God, not with you. Everything you give today flows from what you’ve first received.",
+      "Verse 18 is worth carrying into the morning: “perfect love casts out fear.” Whatever you’re anxious about today, you are loved before you do any of it."
+    ],
+    questions: [ "What fear do you need God’s love to drive out this morning?" ],
+    prayer: "“Father, you loved me first. Let me serve today out of your love, not out of fear.”" },
+  { id: "chr-w07", track: "w", season: "christmas", date: "2027-01-04",
+    title: "Arise, shine", refs: "ISA 60",
+    context: [
+      "Isaiah 60 is a vision of Jerusalem restored, with nations streaming toward its light. Verse 6 pictures them bringing “gold and frankincense,” which is why the church has long read it alongside the visit of the Magi at Epiphany.",
+      "Notice the order in verse 1: “Arise, shine; for your light has come.” The light comes first. The shining is a response."
+    ],
+    soul: [
+      "Leaders can feel pressure to be the light: the energy in the room, the vision, the hope. Isaiah turns that around. You don’t produce the light. You rise because it has already come to you.",
+      "Verse 19 goes further: the LORD himself “will be your everlasting light.” On the dimmest days, you can still reflect a light that isn’t yours."
+    ],
+    questions: [
+      "Where have you been trying to be the light instead of reflecting it?",
+      "What does “arise” look like for you this week, after the holidays?",
+      "Who around you needs to see God’s light, not your performance?"
+    ],
+    prayer: "Pray verse 1 over yourself as you begin the year’s work: “My light has come. Help me rise and shine with your light, not mine.”" },
+  { id: "chr-w08", track: "w", season: "christmas", date: "2027-01-05",
+    title: "Water into wine", refs: "JHN 2:1-11",
+    context: [
+      "Village weddings could last a week, and running out of wine meant real public shame for the family. Jesus used six stone jars kept for ceremonial washing, each holding twenty to thirty gallons. That’s well over a hundred gallons of wine, and the best of the week.",
+      "John calls this the “beginning of his signs.” It happened quietly. The master of the feast didn’t know where the wine came from. The servants did."
+    ],
+    soul: [
+      "Mary’s words to the servants are some of the best advice in the Bible: “Whatever he says to you, do it.” The servants filled jars with water, which made no sense, and carried it to the head table anyway.",
+      "Jesus’ first sign was at a party, saving a family from embarrassment, with abundance nobody needed but everybody enjoyed. That tells you something about his heart. He keeps “the good wine until now.”"
+    ],
+    voice: "C.S. Lewis wrote that the Son of God became a man to enable men to become sons of God. At Cana, the joy of that starts to show.",
+    questions: [
+      "Where have you run out, of energy, joy or patience, as the holidays end?",
+      "What is Jesus asking you to do that seems as odd as filling jars with water?",
+      "Where might he be saving “the good wine” for later in your story?"
+    ],
+    prayer: "Tell Jesus plainly what you’ve run out of, the way Mary did: “They have no wine.” Then pray, “Whatever you tell me, I’ll do it.”" },
 
   /* ───────────── EPIPHANY: The Shepherd King, then With Jesus in Mark ───────────── */
   { id: "epi-w01", track: "w", season: "epiphany", date: "2027-01-06", title: "The LORD looks at the heart", refs: "1SA 16" },
