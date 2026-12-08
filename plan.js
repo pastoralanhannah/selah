@@ -1413,13 +1413,108 @@ window.PLAN = {
     prompt: "Read verses 5–9 slowly. Tomorrow is Palm Sunday. Rest today under “the shadow of your wings” before Holy Week begins." },
 
   /* ───────────── HOLY WEEK & EASTER ───────────── */
-  { id: "hw-sun01", track: "sun", season: "holyweek", date: "2027-03-21", title: "Your King comes, humble", refs: "ZEC 9:9-10; MRK 11:1-11" },
-  { id: "hw-w01", track: "w", season: "holyweek", date: "2027-03-22", title: "She has done a beautiful thing", refs: "MRK 14:1-31" },
-  { id: "hw-w02", track: "w", season: "holyweek", date: "2027-03-23", title: "He washed their feet", refs: "JHN 13:1-17; JHN 13:31-35" },
-  { id: "hw-w03", track: "w", season: "holyweek", date: "2027-03-24", title: "Remain in me", refs: "JHN 15:1-17" },
-  { id: "hw-w04", track: "w", season: "holyweek", date: "2027-03-25", title: "Gethsemane", refs: "MRK 14:32-72" },
-  { id: "hw-w05", track: "w", season: "holyweek", date: "2027-03-26", title: "It is finished", refs: "ISA 53; MRK 15:1-41" },
-  { id: "hw-sab01", track: "sab", season: "holyweek", date: "2027-03-27", title: "The silence of Saturday", refs: "MRK 15:42-47; PSA 31:1-5" },
-  { id: "eas-sun01", track: "sun", season: "easter", date: "2027-03-28", title: "He is risen", refs: "MRK 16:1-8; JHN 20:1-18" }
+  { id: "hw-sun01", track: "sun", season: "holyweek", date: "2027-03-21",
+    title: "Your King comes, humble", refs: "ZEC 9:9-10; MRK 11:1-11",
+    soul: [
+      "Five hundred years before Palm Sunday, Zechariah pictured it: “Behold, your King comes to you!… lowly, and riding on a donkey.” Conquering kings rode warhorses. Jesus chose a borrowed colt that no one had ever ridden. The crowd shouted “Hosanna!”, which means “save us!” Within the week, many of the same voices would shout something else.",
+      "Holy Week is the busiest week of a pastor’s year. Before it begins, notice how your King enters: humbly, unhurried, on his way to give himself away. He doesn’t need you to make this week impressive. Let him come to you first, before you lead anyone else to him."
+    ],
+    questions: [ "Where do you need to welcome the humble King into this week, before the busyness begins?" ],
+    prayer: "“Hosanna, Lord Jesus. Save me. Come into my week, my work and my heart, humble King. I welcome you before I serve anyone.”" },
+  { id: "hw-w01", track: "w", season: "holyweek", date: "2027-03-22",
+    title: "She has done what she could", refs: "MRK 14:1-31",
+    context: [
+      "Two days before Passover, the religious leaders are plotting to arrest Jesus quietly. In Bethany, at the home of Simon the leper, a woman breaks an alabaster jar of pure nard, a perfume worth about a year’s wages, and pours it over Jesus’ head. Some at the table scold her for the waste.",
+      "Jesus defends her: “Leave her alone… She has done what she could. She has anointed my body beforehand for the burying.” Immediately afterward, Judas goes to the chief priests to betray him. At the Passover meal Jesus gives the bread and cup, and Peter insists, “If I must die with you, I will not deny you.”"
+    ],
+    soul: [
+      "Mark sets two people side by side: a woman who gives everything extravagantly, and a disciple who sells Jesus for money. She seems to be the only one who understood that he was going to die, and she responded with love, not calculation.",
+      "Holy Week fills up with tasks, and it’s easy to serve Jesus all week without simply loving him. “She has done what she could.” Not everything; what she could. What is the alabaster jar you could break for him this week, something offered just for him?"
+    ],
+    voice: "Henri Nouwen often wrote that ministry flows from intimacy with Jesus, not the other way around. This woman had nothing to manage that night. She simply loved him.",
+    questions: [
+      "What would it look like to love Jesus extravagantly this week, not just serve him?",
+      "Where might you be calculating with God instead of giving freely?",
+      "What is the “what you could” that Jesus is asking of you, no more and no less?"
+    ],
+    prayer: "Picture yourself in that room in Bethany. Offer Jesus something costly that only he will see, and tell him you love him." },
+  { id: "hw-w02", track: "w", season: "holyweek", date: "2027-03-23",
+    title: "He washed their feet", refs: "JHN 13:1-17; JHN 13:31-35",
+    context: [
+      "John begins the story of the Last Supper this way: “having loved his own who were in the world, he loved them to the end.” Knowing “that the Father had given all things into his hands, and that he came from God and was going to God,” Jesus gets up from the meal, wraps a towel around his waist, and washes his disciples’ feet.",
+      "Washing feet was a slave’s job. Peter protests, “You will never wash my feet!” Jesus answers, “If I don’t wash you, you have no part with me.” Then he gives them a new commandment: “that you love one another. Just as I have loved you.”"
+    ],
+    soul: [
+      "Notice what freed Jesus to serve: he knew who he was, where he came from and where he was going. Secure leaders can kneel. Insecure ones need to be seen standing.",
+      "And don’t skip Peter’s lesson. Before we can wash anyone’s feet, we have to let Jesus wash ours. Pastors are much better at serving than at being served. This morning, let him kneel in front of you. Let him love you to the end."
+    ],
+    questions: [
+      "Is it easier for you to wash others’ feet or to let Jesus wash yours?",
+      "How does knowing who you are in God free you to serve?",
+      "Whose feet is Jesus asking you to wash this week, perhaps at home?"
+    ],
+    prayer: "Picture Jesus kneeling in front of you with a towel. Let him wash you, and don’t argue. Then ask him whose feet he wants you to wash." },
+  { id: "hw-w03", track: "w", season: "holyweek", date: "2027-03-24",
+    title: "Remain in me", refs: "JHN 15:1-17",
+    context: [
+      "On the last night of his life, walking with his disciples, Jesus describes himself as a vine. Israel had often been pictured as God’s vineyard, and a golden vine decorated the entrance to the temple. “I am the vine. You are the branches.”",
+      "The key word, repeated again and again, is “remain”: “Remain in me, and I in you… apart from me you can do nothing.” Then the tenderest words: “Remain in my love… that my joy may remain in you… No longer do I call you servants… But I have called you friends.”"
+    ],
+    soul: [
+      "A branch doesn’t strain to produce grapes. It stays connected, and fruit comes. Ministry can make you feel like a factory, producing sermons, meetings and services. Jesus offers you a different picture: you’re a branch, and your job is to remain.",
+      "In the middle of the busiest week of the year, he calls you friend. Not employee, not servant. Friend. Let that be enough for this morning."
+    ],
+    voice: "Dallas Willard often said that the most important thing in your life is not what you do, but who you become. Branches become fruitful by remaining.",
+    questions: [
+      "What helps you “remain” in Jesus in a busy season?",
+      "Where are you trying to produce fruit by straining instead of staying connected?",
+      "What does it mean to you that Jesus calls you his friend?"
+    ],
+    prayer: "Pray verse 9 slowly: “Remain in my love.” Then just stay with Jesus for a minute, as a friend, with nothing to produce." },
+  { id: "hw-w04", track: "w", season: "holyweek", date: "2027-03-25",
+    title: "Gethsemane", refs: "MRK 14:32-72",
+    context: [
+      "Gethsemane means “oil press,” an olive grove at the foot of the Mount of Olives. Jesus tells his closest friends, “My soul is exceedingly sorrowful, even to death. Stay here and watch.” He falls to the ground and prays, “Abba, Father… Please remove this cup from me. However, not what I desire, but what you desire.” Three times he finds his friends asleep.",
+      "Judas arrives with an armed crowd and betrays Jesus with a kiss. “They all left him, and fled.” Jesus is tried at night before the high priest. In the courtyard below, Peter denies him three times. The rooster crows, and Peter remembers, and weeps."
+    ],
+    soul: [
+      "In Gethsemane, Jesus was completely honest with his Father about what he didn’t want, and then surrendered. That’s the shape of real prayer: “Please remove this cup… However, not what I desire, but what you desire.” Both halves matter.",
+      "And look at Peter. He promised the most and fell the hardest. If you have ever failed Jesus after promising him everything, you are in Peter’s company, and Peter’s story doesn’t end in that courtyard. On Easter morning the angel will mention him by name."
+    ],
+    voice: "Tim Keller often pointed out that Jesus’ anguish in Gethsemane was not fear of physical pain. He was facing the cup of separation from his Father, which he drank so that we never have to.",
+    questions: [
+      "What “cup” are you asking God to take away right now?",
+      "Can you pray, honestly, “not what I desire, but what you desire” about it?",
+      "Where do you see yourself in Peter’s story tonight?"
+    ],
+    prayer: "Pray your own Gethsemane prayer: tell the Father honestly what you wish he would remove. Then, if you can, add Jesus’ words of surrender." },
+  { id: "hw-w05", track: "w", season: "holyweek", date: "2027-03-26",
+    title: "It is finished", refs: "ISA 53; MRK 15:1-41; JHN 19:28-30",
+    context: [
+      "Seven centuries before the cross, Isaiah described a suffering servant: “He was despised and rejected by men, a man of suffering… he was pierced for our transgressions… and by his wounds we are healed.”",
+      "On Good Friday Jesus is handed over to Pilate, mocked, beaten and crucified at nine in the morning. At noon darkness covers the land. At three he cries, “My God, my God, why have you forsaken me?”, the opening words of Psalm 22. John records his last words: “It is finished!” The temple curtain tears from top to bottom, and a Roman centurion says, “Truly this man was the Son of God!”"
+    ],
+    soul: [
+      "“It is finished.” In Greek it’s one word, tetelestai, and it was also used for a debt paid in full. Whatever you carry today, whatever you have done or failed to do, the cross says: finished. Paid. Nothing left to earn.",
+      "Good Friday is a heavy day for pastors, often with services to lead and words to find. Before you say anything about the cross to anyone else, stand under it yourself. “The LORD has laid on him the iniquity of us all.” That includes you."
+    ],
+    questions: [
+      "What would it mean for you to believe today that it is truly finished?",
+      "What are you still trying to pay for that Jesus already paid?",
+      "Which line of Isaiah 53 do you most need to hear this morning?"
+    ],
+    prayer: "Read Isaiah 53:4–6 slowly, putting your own name in the place of “our” and “we.” Then simply say thank you." },
+  { id: "hw-sab01", track: "sab", season: "holyweek", date: "2027-03-27", title: "The silence of Saturday", refs: "MRK 15:42-47; PSA 31:1-5",
+    note: "Holy Saturday: Jesus lies in the tomb. Joseph of Arimathea buries him, and the women watch where he is laid. Jesus had prayed Psalm 31:5 from the cross (Luke 23:46): “Into your hand I commend my spirit.”",
+    prompt: "Don’t rush to Easter today. Sit for a few minutes in the silence of Saturday, and commend to God whatever you’re still waiting on. Pray Psalm 31:5 as your own." },
+  { id: "eas-sun01", track: "sun", season: "easter", date: "2027-03-28",
+    title: "He is risen", refs: "MRK 16:1-8; JHN 20:1-18",
+    soul: [
+      "Very early on Sunday morning, the women come with spices to anoint a dead body. Instead, an angel: “He has risen! He is not here.” Then a detail only Mark records: “go, tell his disciples and Peter.” Peter, who had denied him three times, is named personally. Easter begins with grace for the one who failed.",
+      "In John’s Gospel, Mary Magdalene stands weeping at the tomb and mistakes Jesus for the gardener, until he says one word: “Mary.” The risen Lord calls his friends by name. This morning, before the crowds, the music and the sermon, let him say yours.",
+      "You have walked from Advent to the empty tomb. Whatever happened along the way, the missed days and the full ones, he is risen, and he goes before you."
+    ],
+    questions: [ "What would it be like to hear the risen Jesus say your name this morning?" ],
+    prayer: "“Christ is risen. He is risen indeed! Lord Jesus, you call me by name. Go before me today, and let me tell what I have seen.”" }
   ]
 };
