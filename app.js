@@ -1,15 +1,15 @@
-/* Tended: a personal morning Bible reading app. All data stays on this device; journal entries and
+/* Selah: a personal morning Bible reading app. All data stays on this device; journal entries and
    Thoughts for Later are also sent to Apple Notes through two small Apple Shortcuts. */
 (() => {
   const P = window.PLAN;
-  const KEY = "tended.v1";
+  const KEY = "selah.v1";
   const VERSION_NAME = "World English Bible";
   const $ = (s, el = document) => el.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   /* ---------- state ---------- */
   const fresh = () => ({ done: {}, read: {}, journal: {}, thoughts: [], scale: 1,
-    shortcuts: { journal: "Tended Journal", thoughts: "Tended Thoughts" } });
+    shortcuts: { journal: "Selah Journal", thoughts: "Selah Thoughts" } });
   let S = fresh();
   try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(fresh(), JSON.parse(raw)); } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
@@ -323,7 +323,7 @@
     view.innerHTML = `<div class="pagehead"><h1>Settings</h1></div>
       <section class="panel"><h2>Text size</h2><p>For Scripture and reflections.</p><div class="sizes">${sizes.map(([v, l]) => `<button class="small ${S.scale === v ? "on" : ""}" data-size="${v}">${l}</button>`).join("")}</div></section>
       <section class="panel"><h2>Connect Apple Notes</h2>
-        <p>Tended sends your journal and your Thoughts for Later to Apple Notes using two small shortcuts. Setting them up takes about five minutes, once.</p>
+        <p>Selah sends your journal and your Thoughts for Later to Apple Notes using two small shortcuts. Setting them up takes about five minutes, once.</p>
         <p><strong>1. Create two notes</strong></p>
         <ol><li>In Notes, create a note titled <strong>Journal</strong>.</li><li>Create another titled <strong>Thoughts for Later</strong>.</li></ol>
         <p><strong>2. Make the journal shortcut</strong></p>
@@ -348,13 +348,13 @@
       </section>
       <section class="panel"><h2>About</h2><p>Scripture is from the World English Bible, which is in the public domain. Everything you mark and write stays on this iPad, except what you choose to send to Apple Notes.</p></section>`;
     view.querySelectorAll("[data-size]").forEach(b => b.onclick = () => { S.scale = +b.dataset.size; document.documentElement.style.setProperty("--scale", S.scale); save(); renderSettings(); });
-    $("#scSave").onclick = () => { S.shortcuts.journal = $("#scJ").value.trim() || "Tended Journal"; S.shortcuts.thoughts = $("#scT").value.trim() || "Tended Thoughts"; save(); $("#scMsg").textContent = "Saved."; };
-    $("#scTest").onclick = () => runShortcut(S.shortcuts.journal, `${long(today())}\nTest from Tended. If you can read this, your journal is connected.`);
-    $("#bkCopy").onclick = async () => { try { await navigator.clipboard.writeText("TENDED-BACKUP:" + btoa(unescape(encodeURIComponent(JSON.stringify(S))))); $("#bkMsg").textContent = "Backup copied. Paste it into a note."; } catch (e) { $("#bkMsg").textContent = "Couldn't copy here."; } };
+    $("#scSave").onclick = () => { S.shortcuts.journal = $("#scJ").value.trim() || "Selah Journal"; S.shortcuts.thoughts = $("#scT").value.trim() || "Selah Thoughts"; save(); $("#scMsg").textContent = "Saved."; };
+    $("#scTest").onclick = () => runShortcut(S.shortcuts.journal, `${long(today())}\nTest from Selah. If you can read this, your journal is connected.`);
+    $("#bkCopy").onclick = async () => { try { await navigator.clipboard.writeText("SELAH-BACKUP:" + btoa(unescape(encodeURIComponent(JSON.stringify(S))))); $("#bkMsg").textContent = "Backup copied. Paste it into a note."; } catch (e) { $("#bkMsg").textContent = "Couldn't copy here."; } };
     $("#bkRestore").onclick = () => {
-      try { const raw = $("#bkIn").value.trim().replace(/^TENDED-BACKUP:/, ""); const data = JSON.parse(decodeURIComponent(escape(atob(raw))));
+      try { const raw = $("#bkIn").value.trim().replace(/^(SELAH|TENDED)-BACKUP:/, ""); const data = JSON.parse(decodeURIComponent(escape(atob(raw))));
         if (!data.done) throw 0; S = Object.assign(fresh(), data); save(); $("#bkIn").value = ""; alertMsg("Progress restored."); }
-      catch (e) { alertMsg("That doesn't look like a Tended backup."); }
+      catch (e) { alertMsg("That doesn't look like a Selah backup."); }
     };
     const alertMsg = m => { $("#bkMsg").textContent = m; };
   }
@@ -374,7 +374,7 @@
       else if (h === "settings") renderSettings();
       else await renderToday();
     } catch (err) {
-      view.innerHTML = `<div class="panel"><h2>Something went wrong opening this page</h2><p>Check your connection the first time you open Tended, so the Bible text can be saved for offline use. Then try again.</p></div>`;
+      view.innerHTML = `<div class="panel"><h2>Something went wrong opening this page</h2><p>Check your connection the first time you open Selah, so the Bible text can be saved for offline use. Then try again.</p></div>`;
       console.error(err);
     }
     if (!h.startsWith("read-")) window.scrollTo(0, 0);
@@ -386,7 +386,7 @@
   document.addEventListener("visibilitychange", () => { if (!document.hidden && today() !== lastDay) { lastDay = today(); if ((location.hash || "#today") === "#today") route(); } });
 
   fetch("data/bible/books.json").then(r => r.json()).then(b => { BOOKS = b; route(); })
-    .catch(() => { view.innerHTML = `<div class="panel"><h2>Couldn't load the Bible</h2><p>Open Tended once with an internet connection so it can be saved for offline use.</p></div>`; });
+    .catch(() => { view.innerHTML = `<div class="panel"><h2>Couldn't load the Bible</h2><p>Open Selah once with an internet connection so it can be saved for offline use.</p></div>`; });
 
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();

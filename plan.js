@@ -1,4 +1,4 @@
-/* Tended reading plan: Advent 2026 through Easter 2027.
+/* Selah reading plan: Advent 2026 through Easter 2027.
    Three tracks: "w" weekdays (Mon–Fri), "sun" a shorter Sunday reading, "sab" the Saturday Sabbath Psalm.
    Entries without "soul" are outlined; their reflections are still being written. */
 window.PLAN = {
