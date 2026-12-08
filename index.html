@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tended</title>
+<meta name="description" content="A personal morning Bible reading companion.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tended">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#F6F2EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#today">Tended</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#today" data-tab="today">Today</a>
+      <a href="#journey" data-tab="journey">Journey</a>
+      <a href="#bible" data-tab="bible">Bible</a>
+      <a href="#settings" data-tab="settings">Settings</a>
+    </nav>
+  </header>
+  <main id="view" aria-live="polite"><p class="loading">Opening the page…</p></main>
+</div>
+
+<dialog id="sheet">
+  <h3 id="sTitle"></h3>
+  <p id="sHelp"></p>
+  <textarea id="sText" aria-label="Your words"></textarea>
+  <div class="drow">
+    <button id="sCopy">Copy</button>
+    <span class="grow"></span>
+    <button id="sCancel">Cancel</button>
+    <button class="primary" id="sSend">Send to Notes</button>
+  </div>
+  <p class="toast" id="sToast" role="status"></p>
+</dialog>
+
+<div id="quiet" class="quiet" hidden>
+  <div class="qcircle" aria-hidden="true"><span></span></div>
+  <p class="qword" id="qWord">Breathe in</p>
+  <p class="qtime" id="qTime">1:00</p>
+  <button id="qDone">I’m ready to read</button>
+</div>
+
+<script src="plan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
