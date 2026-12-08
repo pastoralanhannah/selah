@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <rect width="1024" height="1024" fill="#F6F2EA"/>
-  <circle cx="512" cy="560" r="300" fill="#E7EBE1"/>
-  <path d="M560 830 V 360 C 560 250 470 210 410 250 C 360 283 365 350 410 370" fill="none" stroke="#6E7D62" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="300" y1="830" x2="724" y2="830" stroke="#6E7D62" stroke-width="20" stroke-linecap="round" opacity=".45"/>
+  <text x="512" y="575" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="320" fill="#22201C">Selah</text>
+  <line x1="442" y1="680" x2="582" y2="680" stroke="#6E7D62" stroke-width="12" stroke-linecap="round"/>
 </svg>
