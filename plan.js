@@ -415,41 +415,478 @@ window.PLAN = {
     prayer: "Tell Jesus plainly what you’ve run out of, the way Mary did: “They have no wine.” Then pray, “Whatever you tell me, I’ll do it.”" },
 
   /* ───────────── EPIPHANY: The Shepherd King, then With Jesus in Mark ───────────── */
-  { id: "epi-w01", track: "w", season: "epiphany", date: "2027-01-06", title: "The LORD looks at the heart", refs: "1SA 16" },
-  { id: "epi-w02", track: "w", season: "epiphany", date: "2027-01-07", title: "A giant and a shepherd boy", refs: "1SA 17:1-30" },
-  { id: "epi-w03", track: "w", season: "epiphany", date: "2027-01-08", title: "The battle is the LORD’s", refs: "1SA 17:31-58" },
-  { id: "epi-sab01", track: "sab", season: "epiphany", date: "2027-01-09", title: "The LORD is my shepherd", refs: "PSA 23" },
-  { id: "epi-sun01", track: "sun", season: "epiphany", date: "2027-01-10", title: "One thing I ask", refs: "PSA 27" },
-  { id: "epi-w04", track: "w", season: "epiphany", date: "2027-01-11", title: "Jonathan, a true friend", refs: "1SA 18" },
-  { id: "epi-w05", track: "w", season: "epiphany", date: "2027-01-12", title: "A covenant of friendship", refs: "1SA 20" },
-  { id: "epi-w06", track: "w", season: "epiphany", date: "2027-01-13", title: "Not by my hand", refs: "1SA 24" },
-  { id: "epi-w07", track: "w", season: "epiphany", date: "2027-01-14", title: "Abigail’s wisdom", refs: "1SA 25" },
-  { id: "epi-w08", track: "w", season: "epiphany", date: "2027-01-15", title: "He strengthened himself in the LORD", refs: "1SA 30" },
-  { id: "epi-sab02", track: "sab", season: "epiphany", date: "2027-01-16", title: "My soul waits in silence", refs: "PSA 62" },
-  { id: "epi-sun02", track: "sun", season: "epiphany", date: "2027-01-17", title: "Your love is better than life", refs: "PSA 63" },
-  { id: "epi-w09", track: "w", season: "epiphany", date: "2027-01-18", title: "Dancing before the LORD", refs: "2SA 5:1-12; 2SA 6:12-23" },
-  { id: "epi-w10", track: "w", season: "epiphany", date: "2027-01-19", title: "Kindness to Mephibosheth", refs: "2SA 9" },
-  { id: "epi-w11", track: "w", season: "epiphany", date: "2027-01-20", title: "When kings go to war", refs: "2SA 11" },
-  { id: "epi-w12", track: "w", season: "epiphany", date: "2027-01-21", title: "You are the man", refs: "2SA 12:1-25; PSA 51" },
-  { id: "epi-w13", track: "w", season: "epiphany", date: "2027-01-22", title: "Leaving Jerusalem barefoot", refs: "2SA 15:13-31; PSA 3" },
-  { id: "epi-sab03", track: "sab", season: "epiphany", date: "2027-01-23", title: "Bless the LORD, my soul", refs: "PSA 103" },
-  { id: "epi-sun03", track: "sun", season: "epiphany", date: "2027-01-24", title: "How lovely is your dwelling place", refs: "PSA 84" },
-  { id: "epi-w14", track: "w", season: "epiphany", date: "2027-01-25", title: "You are my beloved", refs: "MRK 1:1-20" },
-  { id: "epi-w15", track: "w", season: "epiphany", date: "2027-01-26", title: "Early, while it was still dark", refs: "MRK 1:21-45" },
-  { id: "epi-w16", track: "w", season: "epiphany", date: "2027-01-27", title: "Friends who dig through a roof", refs: "MRK 2:1-22" },
-  { id: "epi-w17", track: "w", season: "epiphany", date: "2027-01-28", title: "The Sabbath was made for man", refs: "MRK 2:23-3:35" },
-  { id: "epi-w18", track: "w", season: "epiphany", date: "2027-01-29", title: "Seed that grows while you sleep", refs: "MRK 4:1-34" },
-  { id: "epi-sab04", track: "sab", season: "epiphany", date: "2027-01-30", title: "In peace I will lie down", refs: "PSA 4" },
-  { id: "epi-sun04", track: "sun", season: "epiphany", date: "2027-01-31", title: "You know me", refs: "PSA 139:1-18" },
-  { id: "epi-w19", track: "w", season: "epiphany", date: "2027-02-01", title: "Asleep in the storm", refs: "MRK 4:35-5:20" },
-  { id: "epi-w20", track: "w", season: "epiphany", date: "2027-02-02", title: "Interrupted on the way", refs: "MRK 5:21-43" },
-  { id: "epi-w21", track: "w", season: "epiphany", date: "2027-02-03", title: "A prophet in his hometown", refs: "MRK 6:1-29" },
-  { id: "epi-w22", track: "w", season: "epiphany", date: "2027-02-04", title: "Come away and rest a while", refs: "MRK 6:30-56" },
-  { id: "epi-w23", track: "w", season: "epiphany", date: "2027-02-05", title: "What comes from the heart", refs: "MRK 7:1-23" },
-  { id: "epi-sab05", track: "sab", season: "epiphany", date: "2027-02-06", title: "It is good to give thanks", refs: "PSA 92" },
-  { id: "epi-sun05", track: "sun", season: "epiphany", date: "2027-02-07", title: "In your presence is fullness of joy", refs: "PSA 16" },
-  { id: "epi-w24", track: "w", season: "epiphany", date: "2027-02-08", title: "Crumbs from the table", refs: "MRK 7:24-37" },
-  { id: "epi-w25", track: "w", season: "epiphany", date: "2027-02-09", title: "Do you still not understand?", refs: "MRK 8:1-26" },
+  { id: "epi-w01", track: "w", season: "epiphany", date: "2027-01-06",
+    title: "The LORD looks at the heart", refs: "1SA 16",
+    context: [
+      "Saul has been rejected as king, and Samuel is grieving him. God sends the old prophet to Bethlehem, to a farmer named Jesse, to anoint one of his sons. Jesse lines up seven of them. Samuel sees tall Eliab and thinks, surely this is the one.",
+      "God says no seven times. The youngest isn’t even in the room: “There remains yet the youngest. Behold, he is keeping the sheep.” David is anointed in front of his brothers, and “the LORD’s Spirit came mightily on David from that day forward.” Then, strangely, he goes back to the sheep. His first job for the king is playing the harp."
+    ],
+    soul: [
+      "Epiphany is the season of God showing himself, often where nobody is looking. Here it’s a field outside Bethlehem and a boy no one thought to invite. “Man looks at the outward appearance, but the LORD looks at the heart.” That’s a warning about how we size people up. It’s also a mercy for the parts of you no one sees.",
+      "Notice what the anointing led to: more sheep, and a harp that refreshed a troubled man. David’s calling grew in hidden places, through music and faithfulness. If your unseen work feels small this week, it may be exactly where God is shaping your heart."
+    ],
+    voice: "Eugene Peterson wrote a whole book on David’s story, Leap Over a Wall. Its subtitle fits this season: earthy spirituality for everyday Christians.",
+    questions: [
+      "Where do you feel overlooked, and what might God see there that others don’t?",
+      "How do you tend to size people up by outward appearance, at church or at home?",
+      "What hidden, faithful work is God using to shape your heart right now?"
+    ],
+    prayer: "Read verse 7 slowly. Invite God to look at your heart this morning, not your résumé, and tell him honestly what he’ll find there." },
+  { id: "epi-w02", track: "w", season: "epiphany", date: "2027-01-07",
+    title: "A giant and a shepherd boy", refs: "1SA 17:1-30",
+    context: [
+      "The Philistines and Israel face each other across the Valley of Elah, about fifteen miles west of Bethlehem. Goliath, a champion from Gath, comes out morning and evening for forty days, daring Israel to send one man against him. Saul, the tall king, stays in the camp.",
+      "David is only there on an errand. His father sends him with grain, bread and cheese for his older brothers. When David starts asking about the giant, Eliab, the brother Samuel almost anointed, snaps at him: “I know your pride and the evil of your heart.”"
+    ],
+    soul: [
+      "Before David faces Goliath, he has to face his brother. Some of the most painful opposition doesn’t come from giants out there. It comes from people close to you who think they already know your motives. Eliab had been passed over for the boy he’s now scolding. Hurt people often misread others.",
+      "David doesn’t argue for long. He turns to someone else and keeps going. He won’t let his brother’s contempt decide who he is. And notice how ordinary the doorway to his calling was: an errand with some bread and cheese."
+    ],
+    voice: "Pete Scazzero writes that the patterns we learned in our families follow us into adult life and leadership. David’s story is full of family tension, and so are most of ours.",
+    questions: [
+      "Who close to you has misread your motives, and how have you carried that?",
+      "Is there anyone you might be misreading the way Eliab misread David?",
+      "What ordinary errand might God be using in your life today?"
+    ],
+    prayer: "Bring the person who has misjudged you before God. Ask for freedom from needing their approval, and for a softer heart toward them." },
+  { id: "epi-w03", track: "w", season: "epiphany", date: "2027-01-08",
+    title: "The battle is the LORD’s", refs: "1SA 17:31-58",
+    context: [
+      "Saul offers David his own armor: a bronze helmet, a coat of mail, a sword. David tries walking in it and gives up: “I can’t go with these, for I have not tested them.” He takes his staff, five smooth stones from the brook, and his sling, the tools he had used to protect sheep from lions and bears.",
+      "Goliath mocks him. David answers with the center of the whole story: “the LORD doesn’t save with sword and spear; for the battle is the LORD’s.” One stone, and the giant falls."
+    ],
+    soul: [
+      "Saul’s armor was generous, and it was the wrong fit. Leaders are always being handed someone else’s armor: another pastor’s style, a successful church’s model, a voice in your head about how you should sound. David went with what God had already trained into his hands in the quiet fields.",
+      "And notice where his confidence rested. Not in the stone or his aim, but in the LORD who had been with him before. “The battle is the LORD’s” isn’t a slogan for winning. It’s release from carrying the fight alone."
+    ],
+    voice: "Andy Stanley encourages leaders to find the few things only they can do and lead from those strengths, instead of trying to be good at everything. David knew what fit his hands.",
+    questions: [
+      "Whose armor are you trying to wear right now?",
+      "What has God already trained into your hands through earlier, unseen seasons?",
+      "What battle do you need to hand back to the LORD today?"
+    ],
+    prayer: "Name the giant in front of you this season. Then pray verse 47 back to God in your own words: this battle is yours, not mine." },
+  { id: "epi-sab01", track: "sab", season: "epiphany", date: "2027-01-09", title: "The LORD is my shepherd", refs: "PSA 23",
+    note: "The best-loved psalm, written by a shepherd. Watch the pronouns: in verse 4 David stops talking about God (“he”) and starts talking to him: “for you are with me.”",
+    prompt: "Read it slowly, out loud if you can. When you reach verse 4, stop and stay there. Let “you are with me” be your whole prayer." },
+  { id: "epi-sun01", track: "sun", season: "epiphany", date: "2027-01-10",
+    title: "One thing I ask", refs: "PSA 27",
+    soul: [
+      "David asks God for many things in the Psalms, but here he narrows it to “one thing”: to dwell in the LORD’s house, “to see the LORD’s beauty.” Not to run the house. To live there, and look.",
+      "This morning you’ll be busy in God’s house. Before you serve in it, sit in it. The psalm ends with words for anyone still waiting on something: “Wait for the LORD. Be strong, and let your heart take courage.”"
+    ],
+    questions: [ "If you could ask God for only one thing this morning, what would it be?" ],
+    prayer: "“LORD, before I serve in your house today, let me see your beauty. Give my heart courage while I wait.”" },
+  { id: "epi-w04", track: "w", season: "epiphany", date: "2027-01-11",
+    title: "Jonathan, a true friend", refs: "1SA 18",
+    context: [
+      "After Goliath, Saul keeps David at court. Saul’s son Jonathan, the crown prince and a proven warrior himself, is drawn to David at once: “the soul of Jonathan was knit with the soul of David.” He gives David his robe, his sword, his bow and his sash, the signs of his own position.",
+      "Meanwhile the women sing a song that sours Saul for good: “Saul has slain his thousands, and David his ten thousands.” From then on Saul watches David with suspicion. Two men who stand to lose the throne to David react in opposite ways."
+    ],
+    soul: [
+      "Jonathan had every reason to feel threatened. He was the heir. Instead he took off his robe and put it on David. Saul counted: thousands, ten thousands. Jonathan gave. Comparison turns a gift into a threat; love turns a threat into a friend.",
+      "Ministry gives comparison plenty of fuel: other churches, other pastors, numbers, staff who may one day outgrow you. Jonathan shows another way. Celebrating someone else’s calling is one of the freest things a leader can do."
+    ],
+    voice: "John Maxwell often writes that a leader’s greatest job is raising up other leaders, even ones who may one day go further than you.",
+    questions: [
+      "Where is comparison quietly stealing your joy right now?",
+      "Whose gifts or growth could you celebrate this week, even if it costs you something?",
+      "Who has been a Jonathan to you?"
+    ],
+    prayer: "Name someone whose success stirs something in you. Pray a real blessing over them, by name, and ask God to make you more like Jonathan than Saul." },
+  { id: "epi-w05", track: "w", season: "epiphany", date: "2027-01-12",
+    title: "A covenant of friendship", refs: "1SA 20",
+    context: [
+      "Saul’s jealousy has turned murderous. David slips away and meets Jonathan in secret. They agree on a signal: at the new moon feast Jonathan will learn what his father intends, then shoot arrows in a field. Where the arrows land will tell David whether to come home or run.",
+      "The answer is run. The two friends weep together, and Jonathan sends David off with a blessing: “Go in peace… The LORD is between me and you… forever.” Jonathan goes back to the city and his father. David becomes a fugitive."
+    ],
+    soul: [
+      "Pastors are often surrounded by people and still lonely. Many carry other people’s burdens all week with almost no one carrying theirs. David had Jonathan: someone who told him the truth, risked something for him, and wept with him.",
+      "Friendship like that rarely happens by accident. It takes time, honesty and a willingness to be known, not just useful. The question this morning isn’t whether you are a good friend to your congregation. It’s whether you have a friend."
+    ],
+    voice: "C.S. Lewis wrote in The Four Loves that friendship is born the moment one person says to another, “What! You too?”",
+    questions: [
+      "Who knows you, not just your role?",
+      "What would it take to invest in one or two real friendships this year?",
+      "Is there a friend you need to reach out to this week?"
+    ],
+    prayer: "Thank God for the friends who have been Jonathans to you. If you feel alone, tell him honestly, and ask him for a friend." },
+  { id: "epi-w06", track: "w", season: "epiphany", date: "2027-01-13",
+    title: "Not by my hand", refs: "1SA 24",
+    context: [
+      "Saul takes three thousand chosen men to hunt David in the wilderness of En Gedi, near the Dead Sea. He steps into a cave to relieve himself, the very cave where David and his men are hiding in the back.",
+      "David’s men call it a gift from God. David creeps up and cuts off a corner of Saul’s robe, and even that troubles his conscience: “The LORD forbid that I should do this thing to my lord, the LORD’s anointed.” He lets Saul walk out, then calls after him and holds up the piece of robe."
+    ],
+    soul: [
+      "David had the opportunity, the justification and the encouragement of his friends. He still wouldn’t take into his own hands what belonged to God. He had been anointed king, and he refused to grab the throne.",
+      "Leaders get hurt by people over them, by boards, by those who should have protected them. The temptation isn’t always to strike back. Sometimes it’s to cut off a corner: a quiet word, a story told the right way. David leaves the outcome with God and keeps his heart clean: “May the LORD judge between me and you… but my hand will not be on you.”"
+    ],
+    questions: [
+      "Is there someone you’re tempted to “cut a corner” from, with a word or a quiet payback?",
+      "What would it look like to leave your vindication with God?",
+      "Where has God kept you from acting on an anger that felt justified?"
+    ],
+    prayer: "Pray verse 12 about someone who has hurt you. Mean as much of it as you can, and ask God for help with the rest." },
+  { id: "epi-w07", track: "w", season: "epiphany", date: "2027-01-14",
+    title: "Abigail’s wisdom", refs: "1SA 25",
+    context: [
+      "Samuel dies, and David is still on the run with his men. They have quietly protected the flocks of a rich man named Nabal, whose name means “fool.” When David asks for a share at sheep-shearing time, Nabal insults him. David straps on his sword and sets out to wipe out Nabal’s household.",
+      "Nabal’s wife Abigail, “intelligent” in a house run by a man who was “surly and evil,” loads donkeys with food and rides out to meet David. She bows, takes the blame, and reminds him who he is. David stops: “Blessed is your discretion… who have kept me today… from avenging myself with my own hand.”"
+    ],
+    soul: [
+      "One chapter after sparing Saul, David nearly does to a fool what he wouldn’t do to a king. Big victories don’t make us immune. Sometimes it’s the petty insult, not the great betrayal, that has us strapping on a sword.",
+      "God sent Abigail, someone brave enough to stand in the road and say, wait. Every leader needs people like her. And every leader needs to be the kind of person who stops and listens when they show up."
+    ],
+    voice: "Pete Scazzero writes that you can’t be spiritually mature while staying emotionally immature. Even a man after God’s own heart still had growing up to do.",
+    questions: [
+      "What small insult or irritation has gotten under your skin lately?",
+      "Who are the Abigails in your life, and do you make it easy for them to speak?",
+      "Is there a “sword” you need to put down today?"
+    ],
+    prayer: "Thank God for the people who have stood in your road and said wait. Ask for ears to hear them, and to be that voice for someone else." },
+  { id: "epi-w08", track: "w", season: "epiphany", date: "2027-01-15",
+    title: "He strengthened himself in the LORD", refs: "1SA 30",
+    context: [
+      "David and his men come home to Ziklag, the Philistine town where they have been living, and find it burned. Their wives and children have been carried off by Amalekite raiders. The men weep until they have no strength left to weep, and then they talk of stoning David.",
+      "Then comes one of the great lines in the Bible: “David strengthened himself in the LORD his God.” He asks God what to do, pursues, and recovers everyone. Afterward he insists that the two hundred men who were too exhausted to keep going will receive the same as those who fought: “They shall share alike.”"
+    ],
+    soul: [
+      "Leadership has days like Ziklag: loss, grief, and people looking for someone to blame. David had no Jonathan nearby and no Samuel to call. Before he could lead anyone, he had to find strength in God for himself.",
+      "Then notice how he leads. The tired ones who stayed with the baggage share alike. There’s no first class for the strong. The grace David found in the crisis became grace toward the weary on his team."
+    ],
+    voice: "A.W. Tozer wrote that what comes into our minds when we think about God is the most important thing about us. At Ziklag, David’s knowledge of God was all he had left, and it held.",
+    questions: [
+      "Where do you go first when things fall apart: to fixing, to blaming, or to God?",
+      "What does it actually look like for you to strengthen yourself in the LORD?",
+      "Who on your team or in your family is tired and needs to know they share alike?"
+    ],
+    prayer: "If you’re in a Ziklag season, tell God exactly what has been lost. Then sit quietly and let him strengthen you before you ask what to do." },
+  { id: "epi-sab02", track: "sab", season: "epiphany", date: "2027-01-16", title: "My soul waits in silence", refs: "PSA 62",
+    note: "A psalm of quiet trust. David repeats himself on purpose: “My soul rests in God alone,” and a few lines later he tells his own soul to “wait in silence for God alone.”",
+    prompt: "Read verses 1–2 and 5–8. Then do what the psalm says and sit in silence for a few minutes. If words come, “pour out your heart before him,” then return to the quiet." },
+  { id: "epi-sun02", track: "sun", season: "epiphany", date: "2027-01-17",
+    title: "Your love is better than life", refs: "PSA 63",
+    soul: [
+      "The title places this psalm “in the desert of Judah.” David has no tabernacle, no singers, no congregation. What he has is thirst: “My soul thirsts for you… in a dry and weary land, where there is no water.”",
+      "Some Sundays you lead from a full heart, and some from a dry one. Both are welcome. David’s conclusion holds either way: “your loving kindness is better than life.”"
+    ],
+    questions: [ "What is your soul thirsty for this morning?" ],
+    prayer: "“God, you are my God. I’m thirsty for you before I lead anyone else to you. Your love is better than life.”" },
+  { id: "epi-w09", track: "w", season: "epiphany", date: "2027-01-18",
+    title: "Dancing before the LORD", refs: "2SA 5:1-12; 2SA 6:12-23",
+    context: [
+      "Years after his anointing, David finally becomes king over all Israel. “David was thirty years old when he began to reign, and he reigned forty years.” He takes Jerusalem and makes it his capital, then brings the ark of the covenant, the sign of God’s presence, into the city.",
+      "The procession is loud and joyful, with shouting, trumpets and sacrifices. David, wearing a simple linen ephod instead of royal robes, “danced before the LORD with all his might.” When he comes home “to bless his household,” his wife Michal meets him with contempt. David answers, “I will be yet more undignified than this.”"
+    ],
+    soul: [
+      "David was the most important man in the country, and he worshiped like he had forgotten. Real worship does that: it makes you less concerned with how you look. If you lead worship, you know how easy it is to manage the moment instead of entering it.",
+      "Then the hard part. David walks home full, ready to bless his family, and meets contempt at the door. Many pastors know the sting of giving everything in public and coming home to someone who sees it differently. Bring both to God: the joy of the morning and the ache at home."
+    ],
+    voice: "C.S. Lewis observed in Reflections on the Psalms that we praise what we enjoy because praise completes the enjoyment. David wasn’t performing. He was enjoying God.",
+    questions: [
+      "When did you last worship with all your might, not managing the moment?",
+      "What helps you forget how you look before God?",
+      "Is there tension at home that you need to bring to God rather than ignore?"
+    ],
+    prayer: "Play a worship song you love and simply enjoy God for its length. Then pray for each person in your household by name." },
+  { id: "epi-w10", track: "w", season: "epiphany", date: "2027-01-19",
+    title: "Kindness to Mephibosheth", refs: "2SA 9",
+    context: [
+      "Once David is secure on the throne, he asks a surprising question: “Is there yet any who is left of Saul’s house, that I may show him kindness for Jonathan’s sake?” In the ancient world a new king usually wiped out the old king’s family. David is remembering his promise to Jonathan.",
+      "The answer is Mephibosheth, Jonathan’s son, “lame in both his feet” since a nurse dropped him while fleeing when he was five (2 Samuel 4:4). He comes trembling and calls himself “such a dead dog as I am.” David gives back his grandfather’s land and gives him a permanent place: “You will eat bread at my table continually.”"
+    ],
+    soul: [
+      "This chapter is a picture of the gospel. You are Mephibosheth: brought to the King’s table not because you’re useful, but because of a promise made to Someone else. You don’t earn the seat, and you don’t lose it on a bad day.",
+      "Pastors can drift into feeling like David in this story, the one handing out kindness. This morning, sit in the other chair. You’re the one who limped in expecting judgment and was given bread."
+    ],
+    questions: [
+      "Where do you still feel like a “dead dog” before God?",
+      "What would change if you believed your place at his table is permanent?",
+      "Who could you show kindness to this week “for Jesus’ sake,” with nothing to gain?"
+    ],
+    prayer: "Picture yourself at the King’s table. Thank Jesus for a seat you didn’t earn, and ask him to help you rest in it today." },
+  { id: "epi-w11", track: "w", season: "epiphany", date: "2027-01-20",
+    title: "When kings go to war", refs: "2SA 11",
+    context: [
+      "“At the time when kings go out” to battle, David sends his army off and stays home. One evening he gets up from his bed, walks on the palace roof, and sees Bathsheba bathing. He sends for her and sleeps with her, and she becomes pregnant.",
+      "Her husband Uriah is one of David’s own elite warriors (2 Samuel 23:39). When David’s cover-up fails, because Uriah is too honorable to go home while his comrades are in the field, David arranges for him to die in battle. The chapter ends: “But the thing that David had done displeased the LORD.”"
+    ],
+    soul: [
+      "This is the man after God’s own heart, and that should sober every leader. The fall doesn’t start on the roof. It starts with David at home when he should have been with his men, getting up from bed in the evening, restless and unaccountable. Isolation, idleness and a feeling of having earned a break make a dangerous mix.",
+      "Most moral failures in ministry aren’t sudden. They grow in the gap between public faithfulness and private drift. This isn’t a chapter for fear. It’s a chapter for honesty. Where is your roof?"
+    ],
+    questions: [
+      "Where are you most isolated or unaccountable right now?",
+      "When you feel tired or entitled to a break, where does your mind tend to drift?",
+      "Who could you invite to ask you the hard questions?"
+    ],
+    prayer: "Ask God to search you gently and honestly. Name any small drift you notice, and ask for the courage to tell one trusted person." },
+  { id: "epi-w12", track: "w", season: "epiphany", date: "2027-01-21",
+    title: "You are the man", refs: "2SA 12:1-25; PSA 51",
+    context: [
+      "Months pass. Then God sends the prophet Nathan, who tells David a story about a rich man who took a poor man’s only lamb. David is furious at the injustice, and Nathan turns the story around: “You are the man!”",
+      "David’s response is the difference between him and Saul: “I have sinned against the LORD.” Nathan answers at once: “The LORD also has put away your sin.” The consequences are real and painful, and the child dies. Psalm 51 is the prayer tradition says David wrote afterward."
+    ],
+    soul: [
+      "Nathan had courage, and David still had a conscience that could be reached. Notice that David saw the sin clearly in someone else’s story before he saw it in his own. That’s how blind spots work.",
+      "Psalm 51 doesn’t only ask for forgiveness; it asks for a new heart: “Create in me a clean heart, O God… Restore to me the joy of your salvation.” If confession has felt like a duty, let it become a door back to joy. God “will not despise a broken and contrite heart.”"
+    ],
+    voice: "Dietrich Bonhoeffer wrote in Life Together that confessing sin to another believer breaks the isolation sin creates, and opens the way into real community.",
+    questions: [
+      "Who is a Nathan in your life, someone with permission to tell you the truth?",
+      "Is there something you see clearly in others that you might be missing in yourself?",
+      "What would it mean to have the joy of your salvation restored?"
+    ],
+    prayer: "Pray Psalm 51:10–12 slowly, as your own words. If something specific comes to mind, confess it plainly, then receive Nathan’s words: the LORD has put away your sin." },
+  { id: "epi-w13", track: "w", season: "epiphany", date: "2027-01-22",
+    title: "Leaving Jerusalem barefoot", refs: "2SA 15:13-31; PSA 3",
+    context: [
+      "Years later, David’s son Absalom steals the hearts of the people and launches a coup. David flees Jerusalem rather than fight in the city. He goes up the Mount of Olives weeping, head covered and barefoot, with his loyal people weeping around him.",
+      "Then the news: “Ahithophel is among the conspirators.” Ahithophel was David’s most trusted counselor, and probably Bathsheba’s grandfather (2 Samuel 11:3; 23:34). Psalm 3 is titled for this very flight. Its wonder is verse 5: “I laid myself down and slept. I awakened, for the LORD sustains me.”"
+    ],
+    soul: [
+      "Betrayed by his son and his closest adviser, partly as the harvest of his own failures: this is about as hard as leadership gets. A thousand years later another King would cross the Kidron and climb the Mount of Olives, betrayed by a friend.",
+      "Yet David slept. Not because the danger had passed, but because God was “a shield around me… the one who lifts up my head.” If you lie awake replaying conflict or disloyalty, this psalm is for you."
+    ],
+    questions: [
+      "Has a betrayal or broken trust left a wound you’re still carrying?",
+      "What has been keeping you awake at night lately?",
+      "How might Jesus, who was betrayed too, meet you there?"
+    ],
+    prayer: "Pray Psalm 3:3 slowly as you breathe: “You, LORD, are a shield around me.” If someone has betrayed you, hand them to God before you sleep tonight." },
+  { id: "epi-sab03", track: "sab", season: "epiphany", date: "2027-01-23", title: "Bless the LORD, my soul", refs: "PSA 103",
+    note: "A psalm David preaches to his own soul. It’s full of what God has done, and it ends in tenderness toward our frailty: “He remembers that we are dust.”",
+    prompt: "Read it slowly. Then make your own short list of “benefits” from this past week, and don’t forget the small ones." },
+  { id: "epi-sun03", track: "sun", season: "epiphany", date: "2027-01-24",
+    title: "How lovely is your dwelling place", refs: "PSA 84",
+    soul: [
+      "This psalm comes from the sons of Korah, a family of temple singers and gatekeepers. They worked in God’s house, and they still longed for it: “My soul longs, and even faints for the courts of the LORD.” Working near God’s presence isn’t the same as living in it, and they knew the difference.",
+      "Verse 6 is for the tired. Pilgrims “passing through the valley of Weeping… make it a place of springs.” Your presence today may be someone’s spring."
+    ],
+    questions: [ "Do you still long for God’s house, or mostly work in it?" ],
+    prayer: "“LORD, a day in your courts is better than a thousand elsewhere. Meet me there this morning before I meet anyone else.”" },
+  { id: "epi-w14", track: "w", season: "epiphany", date: "2027-01-25",
+    title: "You are my beloved", refs: "MRK 1:1-20",
+    context: [
+      "Mark is the shortest and fastest of the Gospels. Early church tradition says Mark wrote down Peter’s preaching, probably for Christians in Rome. He skips the birth stories and opens with John the Baptist in the wilderness, and Jesus coming to be baptized.",
+      "As Jesus comes up out of the water, the heavens tear open, the Spirit descends like a dove, and a voice says: “You are my beloved Son, in whom I am well pleased.” Then he is driven into the wilderness, and then he calls fishermen. From here on, one of Mark’s favorite words is “immediately.”"
+    ],
+    soul: [
+      "Before Jesus preached a sermon, healed anyone or called a single disciple, the Father said: I love you, and I’m pleased with you. The blessing came before the work. That order matters for anyone who serves.",
+      "In this fast-moving Gospel, it’s easy to start running too. Let the first word you hear today be the one Jesus heard. In him, you are beloved. Your ministry flows from that, not toward it."
+    ],
+    voice: "Henri Nouwen built his book Life of the Beloved on one conviction: being God’s beloved is the deepest truth about us, and everything else grows from it.",
+    questions: [
+      "Do you usually feel loved by God before you work, or only after you perform?",
+      "What would change in your day if you began it as beloved?",
+      "What “nets” might Jesus be asking you to leave behind in this season?"
+    ],
+    prayer: "Sit quietly and hear verse 11 spoken over you: “You are my beloved.” Don’t rush to answer. Let it land." },
+  { id: "epi-w15", track: "w", season: "epiphany", date: "2027-01-26",
+    title: "Early, while it was still dark", refs: "MRK 1:21-45",
+    context: [
+      "Jesus’ first full day in Capernaum is packed: teaching in the synagogue, casting out a demon, healing Peter’s mother-in-law, and then the whole town at the door at sunset. Capernaum was a fishing town on the north shore of the Sea of Galilee, and Peter’s house there became Jesus’ base.",
+      "Then: “Early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there.” The disciples hunt him down: “Everyone is looking for you.” Jesus says, “Let’s go elsewhere.” Then he touches a man with leprosy, someone no one touched, and says, “I want to. Be made clean.”"
+    ],
+    soul: [
+      "After the busiest, most successful day of ministry yet, Jesus went off to pray before dawn. When demand came looking for him, he said no. Everyone was looking for him, and he left, because prayer had made clear what he came to do.",
+      "Your mornings with God aren’t a warm-up for ministry. They are where you hear what you’re for, and what you’re not for. And notice what flowed from that clarity: compassion that reached out and touched the untouchable."
+    ],
+    voice: "John Mark Comer’s The Ruthless Elimination of Hurry takes its title from advice Dallas Willard once gave a young pastor. Even on a day like this, Jesus was never in a hurry.",
+    questions: [
+      "Where is “everyone is looking for you” pulling at you right now?",
+      "What has prayer made clear lately about what you’re for, and what you’re not?",
+      "Who is the “untouchable” person Jesus might want to reach through you?"
+    ],
+    prayer: "Thank God for this quiet early time. Ask him what you came out for, and listen. Then ask for the freedom to say no to one thing this week." },
+  { id: "epi-w16", track: "w", season: "epiphany", date: "2027-01-27",
+    title: "Friends who dig through a roof", refs: "MRK 2:1-22",
+    context: [
+      "Back in Capernaum, the house is so packed no one can get near the door. Four men carrying a paralyzed friend climb onto the flat roof, dig through the mud and thatch, and lower him down in front of Jesus.",
+      "Jesus, “seeing their faith,” says first: “Son, your sins are forgiven you.” The scribes bristle, since only God can forgive sins, so Jesus heals the man’s body too. Then he eats with tax collectors, saying he came “not to call the righteous, but sinners to repentance.”"
+    ],
+    soul: [
+      "Jesus saw their faith: the friends’ faith. Sometimes you can’t get to Jesus on your own. You need people who will carry you, people who care enough to make a hole in a roof. Pastors spend most of their time on the carrying side of the mat. Some seasons you need to be the one carried.",
+      "And notice what Jesus gives first. Not what the man came for, but what he needed most. He may be doing the same with you."
+    ],
+    voice: "Andy Stanley often says that circles are better than rows: we grow most among a few people who know us, not just sitting in an audience.",
+    questions: [
+      "Who are the four who would carry you if you couldn’t walk?",
+      "Is there part of your life where you need to let others carry you right now?",
+      "What might Jesus want to give you before what you’re asking for?"
+    ],
+    prayer: "Thank God for the people who have carried you. Then name one person you can carry to Jesus in prayer today, and do it." },
+  { id: "epi-w17", track: "w", season: "epiphany", date: "2027-01-28",
+    title: "The Sabbath was made for man", refs: "MRK 2:23-3:35",
+    context: [
+      "The conflict grows. The Pharisees object when Jesus’ disciples pick grain on the Sabbath, and again when Jesus heals a man’s withered hand there. Jesus answers: “The Sabbath was made for man, not man for the Sabbath.” By 3:6, religious and political leaders are already plotting to kill him.",
+      "Then people close to him, and later his mother and brothers, come to take him home, saying, “He is insane.” Surrounded by followers, Jesus answers that “whoever does the will of God is my brother, my sister, and mother.”"
+    ],
+    soul: [
+      "The Sabbath is a gift, not one more job. For pastors, the day others rest is often the day you work hardest, so a real Sabbath takes intention. Saturday in this app is meant to be exactly that: not another assignment, but permission.",
+      "And if the people closest to you sometimes misunderstand your calling, Jesus knows the feeling. His family thought he had lost his mind. He doesn’t reject them. He widens his family to include everyone who does God’s will."
+    ],
+    voice: "Pete Scazzero describes Sabbath as a weekly day to stop, rest, delight and contemplate. It reminds us every week that the world does not depend on us.",
+    questions: [
+      "Does Sabbath feel more like a gift or a rule to you right now?",
+      "What would make your Saturday more restful and full of delight?",
+      "Where have you felt misunderstood by the people closest to you?"
+    ],
+    prayer: "Thank God for the gift of Sabbath. Ask him what one change would help you receive it this Saturday." },
+  { id: "epi-w18", track: "w", season: "epiphany", date: "2027-01-29",
+    title: "Seed that grows while you sleep", refs: "MRK 4:1-34",
+    context: [
+      "Jesus teaches from a boat to a crowd on the shore, using parables: short stories from farm life with a hidden edge. In the parable of the sower, only some seed lands on good soil, but that seed yields thirty, sixty, even a hundred times what was sown.",
+      "Only Mark records the parable of the seed growing secretly. A farmer scatters seed, then sleeps and gets up, night and day, “and the seed should spring up and grow, though he doesn’t know how.” Then comes the mustard seed, tiny, which becomes a shelter for birds."
+    ],
+    soul: [
+      "This is good news for tired leaders. You scatter, and then you sleep. Growth happens “though he doesn’t know how.” Your sleep isn’t laziness. It’s a confession that God, not you, makes things grow.",
+      "Some of what you’ve planted in people over the years is growing underground right now. You may never see the harvest. You don’t have to."
+    ],
+    questions: [
+      "Where are you anxious about growth you can’t see?",
+      "What seed have you planted that you need to trust God with?",
+      "Are you getting enough sleep, literally, to trust God with the night shift?"
+    ],
+    prayer: "Name a few people or efforts you’ve been sowing into. Hand them to God one by one, and tell him you’ll trust him with the growing." },
+  { id: "epi-sab04", track: "sab", season: "epiphany", date: "2027-01-30", title: "In peace I will lie down", refs: "PSA 4",
+    note: "An evening psalm. David lies down in the middle of trouble and still finds peace: “In peace I will both lay myself down and sleep.”",
+    prompt: "Read it now, and again tonight before bed. Pray verse 8 as you turn out the light." },
+  { id: "epi-sun04", track: "sun", season: "epiphany", date: "2027-01-31",
+    title: "You know me", refs: "PSA 139:1-18",
+    soul: [
+      "“LORD, you have searched me, and you know me.” Sunday is a day of being seen by many people and known by few. Here is the One who knows you completely: when you sit and when you rise, your words before you speak them, the shape of you before you were born.",
+      "Being fully known could be frightening. But David says God hems you in “behind and before” and lays his hand on you. Walk into today held."
+    ],
+    questions: [ "What part of you do you most need to remember God fully knows, and loves?" ],
+    prayer: "“LORD, you know me. Go behind me and before me today, and keep your hand on me.”" },
+  { id: "epi-w19", track: "w", season: "epiphany", date: "2027-02-01",
+    title: "Asleep in the storm", refs: "MRK 4:35-5:20",
+    context: [
+      "That evening Jesus says, “Let’s go over to the other side,” and a violent storm hits the Sea of Galilee. The lake sits low in a basin of hills, and sudden storms are common. Experienced fishermen are terrified, while Jesus is “asleep on the cushion.” They wake him: “Teacher, don’t you care that we are dying?”",
+      "He speaks to the sea, “Peace! Be still!”, and it obeys. On the other side, in Gentile territory, he frees a man tormented by a legion of demons. The healed man begs to come along, but Jesus sends him home: “Go to your house, to your friends, and tell them what great things the Lord has done for you.”"
+    ],
+    soul: [
+      "“Don’t you care?” is one of the most honest prayers in the Gospels. Jesus doesn’t scold the question. He gets up and deals with the storm, and only then asks about their fear. If you’re asking “don’t you care?” in this season, you can say it to him.",
+      "Then a surprise: the man who wants to follow Jesus is sent home. Sometimes the bravest calling is to go back to the people who knew you before, and simply tell them what God has done."
+    ],
+    voice: "C.S. Lewis has a character in Narnia say that Aslan isn’t safe, but he is good. The disciples learned both on the same night.",
+    questions: [
+      "Where are you asking Jesus, “Don’t you care?”",
+      "What storm do you need to hear him speak “Peace! Be still!” over?",
+      "Who back home needs to hear what God has done for you?"
+    ],
+    prayer: "Tell Jesus honestly about your storm. Then be still and picture him standing up in the boat and speaking peace over it." },
+  { id: "epi-w20", track: "w", season: "epiphany", date: "2027-02-02",
+    title: "Interrupted on the way", refs: "MRK 5:21-43",
+    context: [
+      "Jairus, a leader of the local synagogue, falls at Jesus’ feet: his twelve-year-old daughter is dying. On the way, a woman who has been bleeding for twelve years, unclean and isolated, touches Jesus’ clothes in the crowd and is healed.",
+      "Jesus stops. He looks for her and calls her by a family name: “Daughter, your faith has made you well.” While he is still speaking, word comes that Jairus’ daughter has died. Jesus says, “Don’t be afraid, only believe,” goes to the house, and raises her."
+    ],
+    soul: [
+      "Jairus was a religious leader, desperate, and Jesus stopped for someone else on the way. Imagine standing there while every second counted. Jesus wasn’t in a hurry, even then, and nothing was lost by his stopping.",
+      "A pastor’s day is full of interruptions. Some are distractions, but some are the work. And if you’ve ever felt like Jairus, waiting while Jesus seems busy with someone else, hear what he says to you: “Don’t be afraid, only believe.”"
+    ],
+    voice: "Henri Nouwen told of an older professor who said he had spent his life complaining that his work kept being interrupted, until he realized the interruptions were his work.",
+    questions: [
+      "How do you usually respond to interruptions?",
+      "Is there an interruption this week that might actually be the work?",
+      "Where are you waiting on Jesus and need to hear, “Don’t be afraid, only believe”?"
+    ],
+    prayer: "Ask Jesus for the grace to be unhurried today. If you are waiting on him for something, tell him, and pray verse 36 back to him." },
+  { id: "epi-w21", track: "w", season: "epiphany", date: "2027-02-03",
+    title: "A prophet in his hometown", refs: "MRK 6:1-29",
+    context: [
+      "Jesus returns to Nazareth. The people know him as the carpenter, Mary’s son, whose brothers and sisters still live there. Their familiarity turns to offense, and Jesus says, “A prophet is not without honor, except in his own country.” Mark adds: “He marveled because of their unbelief.”",
+      "Then he sends the Twelve out in pairs, carrying almost nothing. Mark breaks into their mission with a flashback: Herod Antipas had John the Baptist beheaded at a birthday banquet, because of a rash promise and his fear of losing face in front of his guests."
+    ],
+    soul: [
+      "Familiarity can make it hard to see God at work. It happened in Nazareth, and it can happen to anyone who handles holy things every week. Jesus’ neighbors missed him because they thought they already knew him.",
+      "Then there are two kings in this chapter. Herod kills a prophet rather than lose face. Jesus sends his friends out with nothing so they’ll learn to depend on God. Which drives your decisions more: what others will think, or what God has asked?"
+    ],
+    questions: [
+      "Where might familiarity be keeping you from seeing Jesus freshly?",
+      "Have you felt dishonored among the people who know you best?",
+      "Is there a decision you’re making mainly to save face?"
+    ],
+    prayer: "Ask Jesus to let you see him this morning as if for the first time. Bring him any place where fear of other people’s opinions has a hold on you." },
+  { id: "epi-w22", track: "w", season: "epiphany", date: "2027-02-04",
+    title: "Come away and rest a while", refs: "MRK 6:30-56",
+    context: [
+      "The Twelve come back from their mission full of stories. It’s so busy that “they had no leisure so much as to eat,” and Jesus says: “Come away into a deserted place, and rest awhile.” But the crowds run ahead and are waiting when the boat lands.",
+      "Jesus “had compassion on them because they were like sheep without a shepherd.” He feeds five thousand men with five loaves and two fish. That night he comes to his frightened disciples walking on the water: “Cheer up! It is I! Don’t be afraid.”"
+    ],
+    soul: [
+      "Jesus planned rest for his team. He noticed they hadn’t eaten and called them away. That shows you the kind of leader he is, and how he might want you to care for the people who serve alongside you.",
+      "The rest got interrupted, and his compassion still flowed. But notice who spoke first: he was the one who said, come away. If your rhythms keep collapsing, start where he started. Hear his invitation before you plan anything."
+    ],
+    voice: "Eugene Peterson wrote an essay called “The Unbusy Pastor.” He argued that a pastor’s busyness is usually a sign not of devotion but of vanity or laziness: letting others set the agenda.",
+    questions: [
+      "When did you last truly rest?",
+      "Is there someone on your team who needs you to say, “Come away and rest”?",
+      "Where do you need to hear Jesus say, “It is I! Don’t be afraid”?"
+    ],
+    prayer: "Hear verse 31 as Jesus’ invitation to you. Ask him to show you when and where to rest this week, and who else needs rest." },
+  { id: "epi-w23", track: "w", season: "epiphany", date: "2027-02-05",
+    title: "What comes from the heart", refs: "MRK 7:1-23",
+    context: [
+      "Religious leaders from Jerusalem notice that Jesus’ disciples eat without the ceremonial hand-washing their tradition required. Jesus answers with Isaiah: “This people honors me with their lips, but their heart is far from me.”",
+      "He explains that what goes into a person doesn’t defile them; what comes out of the heart does. Mark adds a quiet note that Jesus was “making all foods clean.” Then Jesus lists what comes from within: evil thoughts, greed, deceit, envy, pride and more."
+    ],
+    soul: [
+      "The people Jesus confronts here weren’t careless. They were the most devoted religious professionals of their day. That’s what makes this passage uncomfortable for pastors. It’s possible to honor God with your lips every week while your heart drifts far away.",
+      "Jesus isn’t after better rules. He’s after your heart. And the good news is that he doesn’t only expose it. He came to make it new."
+    ],
+    voice: "Dallas Willard’s Renovation of the Heart rests on this passage’s insight: life flows from the heart, so the heart is where real change has to happen. Managing the outside isn’t enough.",
+    questions: [
+      "Where might your lips be running ahead of your heart right now?",
+      "Is there a habit or routine you keep that has lost its heart?",
+      "Which of the things in verses 21–22 do you notice in yourself lately?"
+    ],
+    prayer: "Pray Psalm 51:10 again: “Create in me a clean heart, O God.” Then tell God honestly how near or far your heart feels this morning." },
+  { id: "epi-sab05", track: "sab", season: "epiphany", date: "2027-02-06", title: "It is good to give thanks", refs: "PSA 92",
+    note: "The only psalm titled “A song for the Sabbath day.” It celebrates God’s faithfulness morning and night, and ends with the righteous still bearing fruit “in old age.”",
+    prompt: "Read verses 1–4 this morning and again this evening. In between, notice a few of God’s works today and let them make you glad." },
+  { id: "epi-sun05", track: "sun", season: "epiphany", date: "2027-02-07",
+    title: "In your presence is fullness of joy", refs: "PSA 16",
+    soul: [
+      "David looks at his life, its boundaries and its portion, and says, “The lines have fallen to me in pleasant places.” Not because everything is easy, but because the LORD himself is his portion.",
+      "This is the last Sunday before Lent begins on Wednesday. Wherever your lines have fallen, God’s presence is there, and “in your presence is fullness of joy.”"
+    ],
+    questions: [ "Where can you see that the lines have fallen to you in pleasant places?" ],
+    prayer: "“LORD, you are my portion. Show me the path of life today, and let me find joy in your presence before I serve.”" },
+  { id: "epi-w24", track: "w", season: "epiphany", date: "2027-02-08",
+    title: "Crumbs from the table", refs: "MRK 7:24-37",
+    context: [
+      "Jesus travels north into Gentile country near Tyre. A Greek woman, Syrophoenician by birth, begs him to free her daughter. Jesus answers with a hard saying about the children’s bread and the dogs. She doesn’t back down: “Yet even the dogs under the table eat the children’s crumbs.” Her daughter is healed.",
+      "Then, in the Decapolis, people bring him a deaf man who can hardly speak. Jesus takes him aside, touches his ears and tongue, looks up to heaven, sighs, and says, “Ephphatha!” that is, “Be opened!”"
+    ],
+    soul: [
+      "The woman’s persistence is breathtaking. She wouldn’t take a hard answer as the last word, and she believed even crumbs from Jesus would be enough. Some prayers are like that: long, repeated, wrestling.",
+      "And notice Jesus’ sigh. He felt the weight of the brokenness in front of him before he healed it. If you carry other people’s pain and sometimes sigh under it, you’re in good company. Ask him to say “Be opened” over whatever in you has closed up."
+    ],
+    questions: [
+      "What prayer have you stopped praying because the answer seemed to be no?",
+      "Where do you feel closed: your ears, your heart, your voice?",
+      "What would “crumbs” from Jesus look like in your situation?"
+    ],
+    prayer: "Pick up an old prayer you’ve set down and pray it again today. Then ask Jesus to sigh with you over what’s broken, and to say, “Be opened.”" },
+  { id: "epi-w25", track: "w", season: "epiphany", date: "2027-02-09",
+    title: "Do you still not understand?", refs: "MRK 8:1-26",
+    context: [
+      "Jesus feeds a second crowd, about four thousand people in Gentile territory, with seven loaves. Soon afterward, in the boat, the disciples worry because they forgot to bring bread. Jesus asks them, “Don’t you understand yet?”",
+      "Then at Bethsaida a blind man is brought to him. After Jesus’ first touch, the man sees, but blurrily: “I see men, but I see them like walking trees.” Jesus touches him again, and he “saw everyone clearly.” It’s the only healing in the Gospels that happens in stages."
+    ],
+    soul: [
+      "This two-stage healing sits between the disciples’ confusion and Peter’s great confession, which comes right after (we’ll reach it later in Lent). The disciples see partly, too. So do we. Jesus doesn’t give up on slow learners. He touches again.",
+      "That’s good news for you and for the people you lead. Growth often comes in stages, with blurry seasons in between. Jesus is patient with your partial sight, and he invites you to be patient with other people’s."
+    ],
+    questions: [
+      "Where are you seeing only partly right now, “like walking trees”?",
+      "Whose slow growth do you need more patience for?",
+      "As Lent begins tomorrow, where do you want Jesus to touch you again?"
+    ],
+    prayer: "Ask Jesus for a second touch wherever your sight is blurry. Then pray for someone you’ve been impatient with, that God would give them clear sight too." },
 
   /* ───────────── LENT ───────────── */
   { id: "lnt-w01", track: "w", season: "lent", date: "2027-02-10", title: "Return to me with all your heart", refs: "JOL 2:12-17; ISA 58:1-12" },
